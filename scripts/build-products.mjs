@@ -28,7 +28,9 @@ const HOME_END = '<!-- products:auto:end -->';
 const read = (p) => fs.readFileSync(p, 'utf8');
 const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // text with **bold** → HTML (everything else escaped)
-const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
+// Latin words and numbers inside Arabic text (« 18V · 2.0Ah », « AS-768 ») are kept in their own order with <bdi>
+const bidi = (h) => h.replace(/(&[a-z#0-9]+;)|([A-Za-z0-9][A-Za-z0-9 .·×+\/-]*[A-Za-z0-9%]|[A-Za-z0-9])/g, (m, ent) => (ent ? m : '<bdi>' + m + '</bdi>'));
+const rich = (s) => bidi(esc(s)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
 const plain = (s) => String(s == null ? '' : s).replace(/\*\*/g, '');
 const js = (s) => JSON.stringify(String(s == null ? '' : s));
 function between(text, start, end, label) {
@@ -102,7 +104,7 @@ function pageHtml(p, base) {
     ]
   };
   const priceHtml = '<span class="price-highlight">' + price + ' درهم</span>';
-  const oldHtml = p.oldPrice ? '\n                <span class="old-price-line">بدل <s>' + Number(p.oldPrice) + ' درهم</s></span>' : '';
+  const oldHtml = p.oldPrice ? '\n                <span class="old-price-line">بدل <s>' + Number(p.oldPrice) + ' درهم</s> · <b>وفّر ' + (Number(p.oldPrice) - price) + ' درهم</b></span>' : '';
   const form = (id, btn, reassure, ph) => `            <form class="order-form" id="${id}">
                 <input type="hidden" name="connection_type" value="${esc(p.connection || '')}">
                 <input type="hidden" name="product_offer" value="1_camera">
@@ -191,7 +193,20 @@ ${JSON.stringify(ld, null, 1).replace(/</g, '\\u003c')}
     </script>
 
 ${pixels}
-    <style>.old-price-line { display: block; margin-top: 4px; color: #8b8fa8; font-size: .55em; font-weight: 600; }</style>
+    <style>
+        .old-price-line { display: block; margin-top: 4px; color: #8b8fa8; font-size: .55em; font-weight: 600; }
+        .old-price-line b { color: #17803f; }
+        .pp-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 6px 0 14px; }
+        .pp-badges span { background: #eef0fb; color: #202895; border-radius: 999px; padding: 6px 12px; font-size: .86rem; font-weight: 700; }
+        .pp-uses { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; max-width: 760px; margin: 0 auto; }
+        .pp-uses div { background: #fff; border: 1px solid #e3e5f0; border-radius: 14px; padding: 14px 10px; text-align: center; font-weight: 700; }
+        .pp-uses i { display: block; font-style: normal; font-size: 1.7rem; margin-bottom: 6px; }
+        .pp-box { max-width: 760px; margin: 0 auto 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; padding: 0; list-style: none; }
+        .pp-box li { background: #fff; border: 1px solid #e3e5f0; border-radius: 12px; padding: 10px 14px; font-weight: 600; }
+        .specs-table { min-width: 0 !important; } .specs-table th { width: 34%; }
+        .pp-box li::before { content: '✓'; color: #17803f; font-weight: 800; margin-inline-end: 8px; }
+        .pp-h3 { text-align: center; margin: 0 0 12px; }
+    </style>
 </head>
 <body class="guard-corps-page">
 ${topOfBody}
@@ -208,7 +223,7 @@ ${topOfBody}
                 <span class="seo-h1-product">${rich(p.headline)}</span>
                 <span class="seo-h1-cta">اطلب دابا بـ ${priceHtml} فقط</span>${oldHtml}
             </h1>
-${p.subtitle ? '            <p class="order-subtitle">\n                ' + rich(p.subtitle) + '\n            </p>\n' : ''}
+${p.subtitle ? '            <p class="order-subtitle">\n                ' + rich(p.subtitle) + '\n            </p>\n' : ''}${(p.badges || []).length ? '            <div class="pp-badges">' + p.badges.map((b) => '<span>' + esc(b) + '</span>').join('') + '</div>\n' : ''}
             <div class="urgency-box">
                 <div class="line1">🔥 عرض اليوم: توصيل مجاني + الدفع عند الاستلام</div>
                 <div class="line2">الكمية محدودة — أكّد طلبك دابا ✅</div>
@@ -235,7 +250,17 @@ ${f.image ? '                    <div class="feature-img"><img src="images/' + e
 ${cta}
         </div>
     </section>
-${yt ? `
+${(p.uses || []).length ? `
+    <section class="features-section">
+        <div class="container">
+            <div class="section-divider"><h2>${esc(p.usesTitle || 'فين تقدر تستعملو؟')}</h2></div>
+            <div class="pp-uses">
+` +
+  p.uses.map((u) => '                <div><i>' + esc(u.icon || '✔') + '</i>' + esc(u.text) + '</div>').join('\n') + `
+            </div>
+        </div>
+    </section>
+` : ''}${yt ? `
     <section class="specs-section">
         <div class="container">
             <div class="short-video-wrap">
@@ -253,18 +278,18 @@ ${yt ? `
             </div>
         </div>
     </section>
-` : ''}${(p.specs || []).length ? `
+` : ''}${(p.specs || []).length || (p.inBox || []).length ? `
     <section class="specs-section">
         <div class="container">
             <div class="section-divider"><h2>المواصفات التقنية</h2></div>
-            <div class="specs-table-wrap">
+${(p.inBox || []).length ? '            <h3 class="pp-h3">شنو كيجيك فالكرطونة</h3>\n            <ul class="pp-box">' + p.inBox.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>\n' : ''}${(p.specs || []).length ? `            <div class="specs-table-wrap">
                 <table class="specs-table">
                     <tbody>
 ${p.specs.map((s) => '                        <tr><th scope="row">' + esc(s[0]) + '</th><td>' + rich(s[1]) + '</td></tr>').join('\n')}
                     </tbody>
                 </table>
             </div>
-        </div>
+` : ''}        </div>
     </section>
 ` : ''}${reviews ? `
     <section class="reviews-section">
@@ -416,11 +441,23 @@ function build(p, base, baseTy) {
 
 function updateHome(products) {
   const file = path.join(ROOT, 'index.html');
-  const home = read(file);
-  const a = home.indexOf(HOME_START), b = home.indexOf(HOME_END);
-  if (a < 0 || b < 0) { console.warn('! homepage: markers ' + HOME_START + ' not found — cards not added'); return; }
-  const cards = products.filter((p) => p.home !== false).map(homeCard).join('\n\n');
-  fs.writeFileSync(file, home.slice(0, a + HOME_START.length) + (cards ? '\n' + cards + '\n                    ' : '') + home.slice(b));
+  let home = read(file);
+  const shown = products.filter((p) => p.home !== false);
+  // a category block on the homepage: <!-- products:auto:lighting:start --> … <!-- products:auto:lighting:end -->
+  // takes the products whose "home": { "category": "lighting" }; the others go between the plain markers
+  const cats = new Set();
+  const fill = (start, end, list) => {
+    const a = home.indexOf(start), b = home.indexOf(end);
+    if (a < 0 || b < 0) return false;
+    const cards = list.map(homeCard).join('\n\n');
+    home = home.slice(0, a + start.length) + (cards ? '\n' + cards + '\n                    ' : '') + home.slice(b);
+    return true;
+  };
+  for (const m of home.matchAll(/<!-- products:auto:([a-z0-9-]+):start -->/g)) cats.add(m[1]);
+  for (const c of cats) fill('<!-- products:auto:' + c + ':start -->', '<!-- products:auto:' + c + ':end -->', shown.filter((p) => (p.home || {}).category === c));
+  const rest = shown.filter((p) => !cats.has((p.home || {}).category));
+  if (!fill(HOME_START, HOME_END, rest) && rest.length) console.warn('! homepage: markers ' + HOME_START + ' not found — ' + rest.length + ' card(s) not added');
+  fs.writeFileSync(file, home);
 }
 
 const only = process.argv[2];
