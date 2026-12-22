@@ -18,7 +18,7 @@
  *   • « مزامنة الآن » in the panel (or the optional 15-minute trigger, installSiftTrigger) catches anything missed.
  */
 
-var SIFT_BASE = 'https://app.sift.ma/api/v1';
+var SIFT_BASE = 'https://api.sift.ma/api/v1';   // SIFT moved its API here in Dec 2026 (app.sift.ma/api now answers 404)
 var SIFT_COL = 17; // Q
 var SIFT_HEADER = 'SIFT';
 var SIFT_LABELS = {
