@@ -1,0 +1,147 @@
+{
+  "name": "Caméra solaire Saqr 4G zoom 36×",
+  "orderName": "كاميرا الصقر",
+  "source": "saqr",
+  "unit": [
+    "caméra",
+    "caméras"
+  ],
+  "video": "Krn8uxEeSBw",
+  "title": "Caméra solaire 4G zoom optique 36× au Maroc | Saqr",
+  "description": "Caméra de surveillance solaire 4G longue distance à {price} DH : zoom optique 36×, 24MP, batterie 12000mAh. Livraison gratuite, paiement à la livraison.",
+  "hero": {
+    "image": "G4-Saqr.jpeg",
+    "alt": "Caméra solaire 4G Saqr installée sur une maison au Maroc"
+  },
+  "headline": "Caméra solaire **Saqr 4G** : zoom optique 36× et 24MP pour la longue distance",
+  "subtitle": "Notre caméra pour les fermes et les villas : vrai zoom optique, panneaux solaires **20W** et batterie **12000mAh**. Carte SD offerte avec chaque commande.",
+  "badges": [
+    "🔍 Zoom optique 36×",
+    "📷 24MP",
+    "🔋 12000mAh",
+    "🎁 Carte SD offerte"
+  ],
+  "features": {
+    "title": "Pourquoi choisir la caméra Saqr ?",
+    "items": [
+      {
+        "image": "zoom.webp",
+        "title": "Vrai zoom optique 36×",
+        "text": "L’objectif PTZ rapproche **36 fois** en optique, pour lire une plaque ou reconnaître un visage de loin."
+      },
+      {
+        "image": "quality.jpg",
+        "title": "24 mégapixels, deux écrans",
+        "text": "Deux objectifs et **deux images** dans l’application : la vue panoramique et le détail du zoom."
+      },
+      {
+        "image": "hero.jpg",
+        "title": "Solaire 20W + 12000mAh",
+        "text": "Deux panneaux de **20W** au total et 3 batteries 21700 : **3 à 4 semaines** en veille ou en enregistrement sur mouvement, même sans soleil."
+      },
+      {
+        "image": "G1-Saqr.jpeg",
+        "title": "Suivi intelligent et laser de nuit",
+        "text": "Suivi des personnes, alertes immédiates et vision nocturne au laser jusqu’à **50 mètres**."
+      }
+    ]
+  },
+  "specs": [
+    [
+      "Résolution",
+      "24MP Ultra HD"
+    ],
+    [
+      "Zoom",
+      "Optique 36×"
+    ],
+    [
+      "Objectifs",
+      "Grand angle + PTZ pour le zoom"
+    ],
+    [
+      "Connexion",
+      "4G avec carte SIM"
+    ],
+    [
+      "Panneaux solaires",
+      "2 panneaux, 20W au total"
+    ],
+    [
+      "Batterie",
+      "12000mAh (3 × 21700)"
+    ],
+    [
+      "Application",
+      "UBox (Android et iOS)"
+    ],
+    [
+      "Vision nocturne",
+      "Laser, infrarouge et couleur, jusqu’à 50 m"
+    ],
+    [
+      "Intelligence",
+      "Suivi des personnes"
+    ],
+    [
+      "Boîtier",
+      "Métal, IP66"
+    ]
+  ],
+  "galleryLead": "La caméra Saqr en situation 👇",
+  "gallery": [
+    {
+      "image": "G1-Saqr.jpeg",
+      "alt": "Caméra solaire Saqr dans une ferme"
+    },
+    {
+      "image": "G2-Saqr.jpeg",
+      "alt": "Caméra solaire Saqr sur un chantier"
+    },
+    {
+      "image": "G3-Saqr.jpeg",
+      "alt": "Caméra solaire Saqr sur une maison"
+    },
+    {
+      "image": "G4-Saqr.jpeg",
+      "alt": "Caméra solaire Saqr sur un mur au Maroc"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quelle différence entre zoom optique et zoom numérique ?",
+      "a": "Le zoom optique 36× déplace les lentilles et garde la qualité de l’image. Le zoom numérique agrandit seulement les pixels, et l’image devient floue."
+    },
+    {
+      "q": "Fonctionne-t-elle en WiFi ?",
+      "a": "Non, cette version fonctionne uniquement avec une carte SIM 4G, pour les fermes et les endroits sans internet fixe."
+    },
+    {
+      "q": "Combien de temps tient la batterie sans soleil ?",
+      "a": "De 3 à 4 semaines en veille ou en enregistrement sur mouvement, grâce à la batterie 12000mAh."
+    },
+    {
+      "q": "Quelle application utiliser ?",
+      "a": "**UBox**, disponible sur Android et iPhone. Elle gère l’enregistrement continu et le suivi des personnes."
+    },
+    {
+      "q": "Peut-on la recharger à l’électricité ?",
+      "a": "Oui, avec un câble USB et un chargeur de téléphone ou une batterie externe."
+    },
+    {
+      "q": "Quel est le délai de livraison au Maroc ?",
+      "a": "En général 24 à 48 heures selon la ville. Nous vous appelons avant l’envoi pour confirmer. La livraison est gratuite."
+    },
+    {
+      "q": "Comment se passe le paiement ?",
+      "a": "Vous payez en espèces à la livraison, après avoir reçu et vu le produit. Aucun paiement en ligne."
+    }
+  ],
+  "retarget": "Caméra solaire **Saqr 4G** : zoom optique 36×, 24MP et paiement à la livraison.",
+  "home": {
+    "category": "cameras",
+    "tag": "Longue distance",
+    "image": "G4-Saqr.jpeg",
+    "text": "Zoom optique 36×, 24MP, 4G, batterie 12000mAh, pour fermes et villas."
+  }
+}

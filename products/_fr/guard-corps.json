@@ -1,0 +1,143 @@
+{
+  "name": "Caméra solaire Guard Corps 4G",
+  "orderName": "كاميرا Guard Corps",
+  "source": "guard-corps",
+  "unit": [
+    "caméra",
+    "caméras"
+  ],
+  "video": "2RbKdmDinAY",
+  "title": "Caméra solaire 4G 3 objectifs 12MP au Maroc | Guard Corps",
+  "description": "Caméra de surveillance solaire 4G à {price} DH : 3 objectifs PTZ indépendants, 12MP, 3 écrans V380 Pro, 8000mAh. Livraison gratuite, paiement à la livraison.",
+  "hero": {
+    "image": "G2.jpeg",
+    "alt": "Caméra solaire 4G Guard Corps à trois objectifs sur une maison"
+  },
+  "headline": "Caméra solaire **Guard Corps 4G** : 3 objectifs PTZ indépendants, 12MP",
+  "subtitle": "Une seule caméra pour surveiller plusieurs directions : 3 images en direct dans **V380 Pro**, détection PIR et suivi automatique.",
+  "badges": [
+    "📷 3 objectifs PTZ",
+    "🖥️ 3 écrans en direct",
+    "📶 4G, sans WiFi",
+    "☀️ Solaire 16W"
+  ],
+  "features": {
+    "title": "Pourquoi choisir la Guard Corps ?",
+    "items": [
+      {
+        "image": "lenses.jpeg",
+        "title": "3 objectifs PTZ + 3 écrans",
+        "text": "Chaque objectif se contrôle séparément dans **V380 Pro**. Celui du bas tourne jusqu’à **350°**."
+      },
+      {
+        "image": "Solar-Panels.jpg",
+        "title": "Solaire 16W + 8000mAh",
+        "text": "Deux panneaux de **16W** au total et une batterie **8000mAh** : une surveillance jour et nuit, sans fil."
+      },
+      {
+        "image": "F-2.webp",
+        "title": "12MP + zoom numérique 10×",
+        "text": "Résolution **12MP** avec zoom numérique **10×** sur chaque objectif."
+      },
+      {
+        "image": "motion.webp",
+        "title": "PIR et nuit en couleur",
+        "text": "Détection humaine **PIR**, suivi automatique, vision nocturne infrarouge ou en couleur, et protection **IP66**."
+      }
+    ]
+  },
+  "specs": [
+    [
+      "Résolution",
+      "12MP"
+    ],
+    [
+      "Objectifs",
+      "3 objectifs PTZ indépendants"
+    ],
+    [
+      "Zoom",
+      "Numérique 10×"
+    ],
+    [
+      "Connexion",
+      "4G avec carte SIM"
+    ],
+    [
+      "Panneaux solaires",
+      "2 panneaux, environ 16W au total"
+    ],
+    [
+      "Batterie",
+      "8000mAh (+ USB 5V)"
+    ],
+    [
+      "Stockage",
+      "Carte SD jusqu’à 128 Go ou cloud"
+    ],
+    [
+      "Application",
+      "V380 Pro"
+    ],
+    [
+      "Protection",
+      "IP66"
+    ]
+  ],
+  "galleryLead": "La Guard Corps de près et en situation 👇",
+  "gallery": [
+    {
+      "image": "G1.jpeg",
+      "alt": "Objectif de la caméra Guard Corps"
+    },
+    {
+      "image": "G2.jpeg",
+      "alt": "Guard Corps installée sur une maison"
+    },
+    {
+      "image": "G3.jpeg",
+      "alt": "Guard Corps et ses panneaux solaires"
+    },
+    {
+      "image": "G4.jpeg",
+      "alt": "Installation de la caméra Guard Corps"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Peut-on contrôler les trois objectifs depuis le téléphone ?",
+      "a": "Oui, chaque objectif se déplace et zoome séparément dans l’application **V380 Pro**."
+    },
+    {
+      "q": "Qu’est-ce que la détection humaine PIR ?",
+      "a": "Un capteur infrarouge qui détecte la chaleur du corps humain à environ 10 à 15 mètres. La caméra déclenche alors une alerte et envoie une notification."
+    },
+    {
+      "q": "Accepte-t-elle une carte SIM et une carte mémoire ?",
+      "a": "Oui, elle a un emplacement pour la SIM 4G et un autre pour une carte SD jusqu’à 128 Go."
+    },
+    {
+      "q": "Comment la connecter en 4G ?",
+      "a": "Insérez la carte SIM, allumez la caméra, puis terminez la connexion dans **V380 Pro**."
+    },
+    {
+      "q": "Peut-on la recharger sans soleil ?",
+      "a": "Oui, avec un chargeur 5V ou une batterie externe en USB."
+    },
+    {
+      "q": "Quel est le délai de livraison au Maroc ?",
+      "a": "En général 24 à 48 heures selon la ville. Nous vous appelons avant l’envoi pour confirmer. La livraison est gratuite."
+    },
+    {
+      "q": "Comment se passe le paiement ?",
+      "a": "Vous payez en espèces à la livraison, après avoir reçu et vu le produit. Aucun paiement en ligne."
+    }
+  ],
+  "retarget": "Caméra solaire **Guard Corps 4G** : 3 objectifs PTZ, 12MP et paiement à la livraison.",
+  "home": {
+    "category": "cameras",
+    "tag": "3 écrans en direct",
+    "image": "G2.jpeg",
+    "text": "3 objectifs PTZ, 12MP, 4G, panneaux 16W, application V380 Pro."
+  }
+}

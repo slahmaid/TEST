@@ -1,0 +1,185 @@
+{
+  "name": "Pulvérisateur électrique à dos Prumysl",
+  "unit": [
+    "pulvérisateur",
+    "pulvérisateurs"
+  ],
+  "title": "Pulvérisateur électrique à dos 16 L au Maroc | Prumysl",
+  "description": "Pulvérisateur électrique à dos à {price} DH : 2 batteries 18V 2.0Ah, jusqu’à 8 heures de travail, pression réglable. Livraison gratuite, paiement à la livraison.",
+  "hero": {
+    "image": "hero.jpeg",
+    "alt": "Pulvérisateur électrique à dos Prumysl utilisé sur des oliviers"
+  },
+  "headline": "Pulvérisateur électrique à dos **Prumysl** : 2 batteries, jusqu’à 8 heures de travail",
+  "subtitle": "Plus besoin de pomper à la main. Remplissez le réservoir, appuyez sur le bouton et traitez votre jardin ou votre ferme sans fatigue.",
+  "badges": [
+    "🔋 2 batteries 18V",
+    "⏱️ Jusqu’à 8 heures",
+    "🎚️ Pression réglable",
+    "🎒 Bretelles confortables"
+  ],
+  "features": {
+    "title": "Pulvérisez sans effort, jusqu’à 8 heures",
+    "items": [
+      {
+        "image": "g3.jpeg",
+        "title": "🔋 2 batteries incluses",
+        "text": "Deux batteries lithium **18V · 2.0Ah** : quand l’une est vide, vous mettez l’autre et vous continuez."
+      },
+      {
+        "image": "g1.jpeg",
+        "title": "⏱️ Jusqu’à 8 heures de travail",
+        "text": "Avec les deux batteries, il travaille jusqu’à **8 heures**, soit une journée de pulvérisation."
+      },
+      {
+        "image": "g2.jpeg",
+        "title": "💪 Sans pompage manuel",
+        "text": "Le moteur électrique crée la pression. Votre main reste sur la gâchette."
+      },
+      {
+        "image": "g4.jpeg",
+        "title": "🎚️ Pression réglable",
+        "text": "Un bouton règle la pression : douce pour les légumes, forte pour les arbres."
+      },
+      {
+        "image": "f3.jpeg",
+        "title": "🎯 Pulvérisation précise",
+        "text": "Lance en inox et plusieurs buses, pour traiter au bon endroit sans gaspiller."
+      },
+      {
+        "image": "f4.jpeg",
+        "title": "🎒 Confortable à porter",
+        "text": "Les bretelles rembourrées répartissent le poids sur le dos."
+      }
+    ]
+  },
+  "usesTitle": "Où l’utiliser ?",
+  "uses": [
+    {
+      "icon": "🌳",
+      "text": "Arbres fruitiers"
+    },
+    {
+      "icon": "🍅",
+      "text": "Légumes"
+    },
+    {
+      "icon": "🌹",
+      "text": "Jardins et rosiers"
+    },
+    {
+      "icon": "🍇",
+      "text": "Vignes"
+    },
+    {
+      "icon": "🌱",
+      "text": "Engrais liquide"
+    },
+    {
+      "icon": "🧴",
+      "text": "Désinfection"
+    }
+  ],
+  "inBox": [
+    "Pulvérisateur électrique",
+    "2 batteries lithium 18V · 2.0Ah",
+    "Chargeur",
+    "Lance en inox",
+    "Gâchette avec verrou",
+    "Buses et joints",
+    "Bretelles rembourrées"
+  ],
+  "specs": [
+    [
+      "Marque",
+      "Prumysl"
+    ],
+    [
+      "Type",
+      "Pulvérisateur électrique à dos"
+    ],
+    [
+      "Réservoir",
+      "16 litres"
+    ],
+    [
+      "Batteries",
+      "2 batteries lithium 18V · 2.0Ah"
+    ],
+    [
+      "Autonomie",
+      "Jusqu’à 8 heures avec les deux batteries"
+    ],
+    [
+      "Pression",
+      "Réglable"
+    ],
+    [
+      "Usage",
+      "Traitements, engrais liquide, désinfection"
+    ]
+  ],
+  "galleryLead": "Le pulvérisateur sous tous les angles 👇",
+  "gallery": [
+    {
+      "image": "hero.jpeg",
+      "alt": "Traitement des oliviers avec le pulvérisateur électrique"
+    },
+    {
+      "image": "g2.jpeg",
+      "alt": "Désinfection avec le pulvérisateur électrique"
+    },
+    {
+      "image": "g3.jpeg",
+      "alt": "Pulvérisateur électrique Prumysl vu de face"
+    },
+    {
+      "image": "g4.jpeg",
+      "alt": "Pulvérisateur électrique vu de côté"
+    },
+    {
+      "image": "f2.jpeg",
+      "alt": "Filtre à l’entrée du réservoir"
+    },
+    {
+      "image": "f3.jpeg",
+      "alt": "Lance, buses et accessoires"
+    },
+    {
+      "image": "f4.jpeg",
+      "alt": "Bretelles rembourrées du pulvérisateur"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Peut-on pulvériser de l’engrais ?",
+      "a": "Oui : produits de traitement, engrais liquide et désinfectant. Filtrez bien les produits épais avant de remplir."
+    },
+    {
+      "q": "Est-il lourd ?",
+      "a": "Non. Il n’a pas de moteur à essence, et les bretelles rembourrées répartissent le poids sur le dos."
+    },
+    {
+      "q": "Combien de temps durent les batteries ?",
+      "a": "Les deux batteries lithium **18V · 2.0Ah** donnent jusqu’à **8 heures** de travail : l’une travaille pendant que l’autre charge."
+    },
+    {
+      "q": "Électrique ou à essence : lequel choisir ?",
+      "a": "L’électrique est plus simple et plus léger pour les jardins, les légumes et les vergers. Le modèle à essence AS-768 convient mieux aux arbres hauts et aux grandes surfaces."
+    },
+    {
+      "q": "Quel est le délai de livraison au Maroc ?",
+      "a": "De 24 à 72 heures selon la ville. Nous vous appelons avant l’envoi pour confirmer. La livraison est gratuite."
+    },
+    {
+      "q": "Comment se passe le paiement ?",
+      "a": "Vous payez en espèces à la livraison, après avoir reçu et vu le produit. Aucun paiement en ligne."
+    }
+  ],
+  "retarget": "Pulvérisateur électrique **Prumysl** : 2 batteries, pression réglable et paiement à la livraison.",
+  "home": {
+    "category": "farm",
+    "tag": "Nouveau",
+    "text": "16 litres, 2 batteries, jusqu’à 8 heures de travail, pression réglable."
+  }
+}

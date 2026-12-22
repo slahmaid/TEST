@@ -1,0 +1,137 @@
+{
+  "name": "Pulvérisateur à essence Prumysl AS-768",
+  "unit": [
+    "pulvérisateur",
+    "pulvérisateurs"
+  ],
+  "title": "Pulvérisateur à essence 20 L AS-768 au Maroc | Prumysl",
+  "description": "Pulvérisateur thermique à dos AS-768 à {price} DH : moteur TU26 2 temps, réservoir 20 litres, pompe en laiton. Livraison gratuite, paiement à la livraison.",
+  "hero": {
+    "image": "hero.jpeg",
+    "alt": "Pulvérisateur à essence Prumysl AS-768 utilisé dans un champ"
+  },
+  "headline": "Pulvérisateur à essence **Prumysl AS-768** avec réservoir de 20 litres",
+  "subtitle": "La haute pression du moteur traite rapidement les arbres hauts et les grandes surfaces.",
+  "badges": [
+    "⛽ Moteur TU26 2 temps",
+    "🧪 Réservoir 20 litres",
+    "🔩 Pompe en laiton",
+    "🎚️ Pression réglable"
+  ],
+  "features": {
+    "title": "La puissance pour les fermes et les arbres hauts",
+    "items": [
+      {
+        "image": "f1.jpeg",
+        "title": "⛽ Moteur TU26 2 temps",
+        "text": "Un moteur à essence puissant, avec démarrage manuel par cordon."
+      },
+      {
+        "image": "g3.jpeg",
+        "title": "🧪 Réservoir de 20 litres",
+        "text": "Une grande capacité pour couvrir plus de surface entre deux remplissages."
+      },
+      {
+        "image": "f2.jpeg",
+        "title": "🔩 Pompe en laiton",
+        "text": "La pompe en laiton donne une haute pression pour atteindre les arbres hauts."
+      },
+      {
+        "image": "f3.jpeg",
+        "title": "🎚️ Pression réglable",
+        "text": "Adaptez la pression au travail : légumes, arbres ou grandes surfaces."
+      }
+    ]
+  },
+  "inBox": [
+    "Pulvérisateur AS-768",
+    "2 lances de pulvérisation",
+    "Poignée",
+    "Tuyau flexible",
+    "Harnais",
+    "Flacon de mélange",
+    "Pièces de rechange",
+    "Notice d’utilisation"
+  ],
+  "specs": [
+    [
+      "Marque",
+      "Prumysl"
+    ],
+    [
+      "Modèle",
+      "AS-768"
+    ],
+    [
+      "Moteur",
+      "TU26 à essence, 2 temps"
+    ],
+    [
+      "Démarrage",
+      "Manuel, par cordon"
+    ],
+    [
+      "Réservoir",
+      "20 litres"
+    ],
+    [
+      "Pompe",
+      "Laiton, pression réglable"
+    ]
+  ],
+  "galleryLead": "Le pulvérisateur sous tous les angles 👇",
+  "gallery": [
+    {
+      "image": "hero.jpeg",
+      "alt": "Pulvérisation d’un champ avec l’AS-768"
+    },
+    {
+      "image": "g2.jpeg",
+      "alt": "Pulvérisateur AS-768 vu de face"
+    },
+    {
+      "image": "g3.jpeg",
+      "alt": "Pulvérisateur à essence Prumysl AS-768"
+    },
+    {
+      "image": "f1.jpeg",
+      "alt": "Moteur TU26 du pulvérisateur"
+    },
+    {
+      "image": "f4.jpeg",
+      "alt": "Ouverture du réservoir de 20 litres"
+    },
+    {
+      "image": "g4.jpeg",
+      "alt": "Commande du pulvérisateur"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quel carburant utiliser ?",
+      "a": "Le moteur 2 temps fonctionne avec un mélange d’essence et d’huile. Le flacon de mélange est fourni et la proportion est indiquée dans la notice."
+    },
+    {
+      "q": "Comment le démarrer ?",
+      "a": "Manuellement, en tirant le cordon, comme une tronçonneuse."
+    },
+    {
+      "q": "Convient-il aux grandes fermes ?",
+      "a": "Oui. La haute pression du moteur traite rapidement les arbres hauts et les grandes surfaces."
+    },
+    {
+      "q": "Quel est le délai de livraison au Maroc ?",
+      "a": "De 24 à 72 heures selon la ville. Nous vous appelons avant l’envoi pour confirmer. La livraison est gratuite."
+    },
+    {
+      "q": "Comment se passe le paiement ?",
+      "a": "Vous payez en espèces à la livraison, après avoir reçu et vu le produit. Aucun paiement en ligne."
+    }
+  ],
+  "retarget": "Pulvérisateur à essence **Prumysl AS-768** : moteur TU26, réservoir 20 litres et paiement à la livraison.",
+  "home": {
+    "category": "farm",
+    "tag": "Grandes surfaces",
+    "text": "Moteur TU26 2 temps, réservoir 20 litres, pompe en laiton."
+  }
+}

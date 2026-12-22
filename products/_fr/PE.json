@@ -1,0 +1,106 @@
+{
+  "name": "Pince à sertir HSC8 6-4A",
+  "orderName": "بانس",
+  "source": "PE",
+  "backend": "PE",
+  "unit": [
+    "pince",
+    "pinces"
+  ],
+  "title": "Pince à sertir embouts HSC8 6-4A au Maroc | Prumysl",
+  "description": "Pince à sertir pour embouts de câblage HSC8 6-4A, 0,25 à 10 mm², à {price} DH. Sertissage carré précis. Livraison gratuite, paiement à la livraison.",
+  "hero": {
+    "image": "Feature-2.jpeg",
+    "alt": "Pince à sertir les embouts de câblage HSC8 6-4A"
+  },
+  "headline": "Pince à sertir **HSC8 6-4A** pour embouts de câblage de 0,25 à 10 mm²",
+  "subtitle": "Un sertissage carré, net et solide pour les électriciens, les ateliers et les bricoleurs.",
+  "badges": [
+    "🔧 0,25 à 10 mm²",
+    "⬛ Sertissage carré",
+    "✋ Poignées confortables",
+    "🛡️ Garantie"
+  ],
+  "features": {
+    "title": "Pourquoi choisir cette pince à sertir ?",
+    "items": [
+      {
+        "image": "Feature-1.webp",
+        "title": "Sertissage solide et précis",
+        "text": "Une pression équilibrée : l’embout reste bien en place sur le fil."
+      },
+      {
+        "image": "Feature-2.jpeg",
+        "title": "Poignées confortables",
+        "text": "Les poignées réduisent la fatigue pendant les longues journées de câblage."
+      },
+      {
+        "image": "Feature-3.jpeg",
+        "title": "Acier résistant",
+        "text": "Une pince faite pour un usage répété, au magasin, à l’atelier ou à la maison."
+      }
+    ]
+  },
+  "specs": [
+    [
+      "Modèle",
+      "HSC8 6-4A"
+    ],
+    [
+      "Section",
+      "0,25 à 10 mm² (AWG 23-7)"
+    ],
+    [
+      "Type de sertissage",
+      "Carré, 4 mâchoires"
+    ],
+    [
+      "Usage",
+      "Embouts de câblage électrique"
+    ]
+  ],
+  "galleryLead": "La pince sous tous les angles 👇",
+  "gallery": [
+    {
+      "image": "Gif-section.webp",
+      "alt": "Pince à sertir HSC8 6-4A sous plusieurs angles"
+    },
+    {
+      "image": "Feature-2.jpeg",
+      "alt": "Pince à sertir HSC8 6-4A"
+    },
+    {
+      "image": "Feature-3.jpeg",
+      "alt": "Mâchoires de la pince et section 0,25 à 10 mm²"
+    }
+  ],
+  "faq": [
+    {
+      "q": "À quoi sert une pince à sertir ?",
+      "a": "Elle fixe un embout métallique au bout d’un fil électrique souple. Le branchement est plus propre et plus solide dans un tableau ou une borne."
+    },
+    {
+      "q": "Quelles sections de fil accepte-t-elle ?",
+      "a": "De 0,25 à 10 mm² (AWG 23 à 7), comme indiqué sur la pince."
+    },
+    {
+      "q": "Y a-t-il une garantie ?",
+      "a": "Oui : garantie Prumysl contre les défauts de fabrication, avec une assistance par téléphone et WhatsApp."
+    },
+    {
+      "q": "Quel est le délai de livraison au Maroc ?",
+      "a": "En général 24 à 48 heures selon la ville. Nous vous appelons avant l’envoi pour confirmer. La livraison est gratuite."
+    },
+    {
+      "q": "Comment se passe le paiement ?",
+      "a": "Vous payez en espèces à la livraison, après avoir reçu et vu le produit. Aucun paiement en ligne."
+    }
+  ],
+  "retarget": "Pince à sertir **HSC8 6-4A** : livraison gratuite et paiement à la livraison.",
+  "home": {
+    "category": "tools",
+    "tag": "Outils",
+    "image": "Feature-2.jpeg",
+    "text": "Pour embouts de 0,25 à 10 mm², sertissage carré."
+  }
+}

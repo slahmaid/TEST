@@ -43,7 +43,7 @@
             id: 'projectors',
             name: 'بروجيكتور شمسي LED',
             desc: '300W أو 400W، ريموت، ضمان 3 سنوات',
-            price: 'من 699 درهم',
+            price: 'من 685 درهم',
             image: 'projectors/images/300W.webp',
             href: 'projectors/',
             tag: 'إضاءة خارجية'

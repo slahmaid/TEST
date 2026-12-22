@@ -1,0 +1,211 @@
+{
+  "name": "Projecteur solaire ARVADIS 400W",
+  "unit": [
+    "projecteur",
+    "projecteurs"
+  ],
+  "title": "Projecteur solaire 400W au Maroc, garantie 3 ans | Prumysl",
+  "description": "Projecteur solaire LED ARVADIS 400W à {price} DH : autonomie jusqu’à 12 heures, aluminium IP66, garantie 3 ans. Livraison gratuite, paiement à la livraison.",
+  "hero": {
+    "image": "p01.jpg",
+    "alt": "Projecteur solaire ARVADIS 400W avec panneau solaire et télécommande"
+  },
+  "headline": "Projecteur solaire **ARVADIS 400W** : un éclairage puissant sans facture d’électricité",
+  "subtitle": "Idéal pour les grandes cours, les fermes et les parkings. Il se recharge au soleil le jour et éclaire jusqu’à 12 heures la nuit, avec un boîtier en aluminium et une télécommande.",
+  "badges": [
+    "☀️ Sans électricité",
+    "🔋 Jusqu’à 12 heures",
+    "🛡️ Garantie 3 ans",
+    "🌙 Allumage automatique"
+  ],
+  "features": {
+    "title": "Pourquoi choisir le projecteur solaire 400W ?",
+    "items": [
+      {
+        "image": "p02.jpg",
+        "title": "🛡️ Garantie 3 ans",
+        "text": "Le projecteur est garanti **3 ans**. Vous achetez l’esprit tranquille."
+      },
+      {
+        "image": "p08.jpg",
+        "title": "🔋 Autonomie jusqu’à 12 heures",
+        "text": "Une charge complète donne **jusqu’à 12 heures** d’éclairage. La durée réelle dépend du soleil et de l’orientation du panneau."
+      },
+      {
+        "image": "p06.jpg",
+        "title": "☀️ 100% solaire",
+        "text": "Panneau solaire séparé de 58 × 35 cm en silicium monocristallin : pas de branchement au réseau et aucune facture."
+      },
+      {
+        "image": "p03.jpg",
+        "title": "💡 Éclairage puissant",
+        "text": "Blanc froid 6000K, LED ZL5730, pour bien voir votre extérieur la nuit."
+      },
+      {
+        "image": "p05.jpg",
+        "title": "🧱 Boîtier en aluminium",
+        "text": "Boîtier entièrement en **aluminium** avec verre résistant, conçu pour la chaleur et l’extérieur."
+      },
+      {
+        "image": "p04.jpg",
+        "title": "🌧️ Résiste à la pluie et à la poussière",
+        "text": "Indice **IP66** : il supporte la pluie, la poussière et la chaleur."
+      },
+      {
+        "image": "p07.jpg",
+        "title": "🌙 Automatique + télécommande",
+        "text": "Il s’allume au coucher du soleil et s’éteint à l’aube. Il a un **détecteur de mouvement**, et la télécommande change le mode et la durée."
+      }
+    ]
+  },
+  "usesTitle": "Où l’utiliser ?",
+  "uses": [
+    {
+      "icon": "🏡",
+      "text": "Villas"
+    },
+    {
+      "icon": "🌳",
+      "text": "Jardins"
+    },
+    {
+      "icon": "🚗",
+      "text": "Parkings"
+    },
+    {
+      "icon": "🏭",
+      "text": "Entrepôts"
+    },
+    {
+      "icon": "🌾",
+      "text": "Fermes"
+    },
+    {
+      "icon": "🏗️",
+      "text": "Chantiers"
+    }
+  ],
+  "inBox": [
+    "Projecteur 400W",
+    "Panneau solaire avec câble",
+    "Télécommande",
+    "Accessoires de fixation"
+  ],
+  "specs": [
+    [
+      "Marque",
+      "ARVADIS"
+    ],
+    [
+      "Modèle",
+      "400W (puissance nominale 40W selon la fiche technique)"
+    ],
+    [
+      "Autonomie",
+      "Jusqu’à 12 heures avec une charge complète"
+    ],
+    [
+      "Panneau solaire",
+      "Panneau solaire séparé de 58 × 35 cm en silicium monocristallin"
+    ],
+    [
+      "Éclairage",
+      "Blanc froid 6000K, LED ZL5730"
+    ],
+    [
+      "Boîtier",
+      "Aluminium avec verre résistant"
+    ],
+    [
+      "Protection",
+      "IP66 : pluie, poussière et chaleur"
+    ],
+    [
+      "Commande",
+      "Télécommande, allumage automatique et détecteur de mouvement"
+    ],
+    [
+      "Hauteur de pose",
+      "2 à 4 mètres"
+    ],
+    [
+      "Dimensions",
+      "Projecteur 37,5 × 31,5 cm · panneau 58 × 35 cm · télécommande 14,9 × 4 cm"
+    ],
+    [
+      "Garantie",
+      "3 ans"
+    ]
+  ],
+  "galleryLead": "Le projecteur sous tous les angles 👇",
+  "gallery": [
+    {
+      "image": "p01.jpg",
+      "alt": "Projecteur ARVADIS 400W, panneau solaire et télécommande"
+    },
+    {
+      "image": "p02.jpg",
+      "alt": "Emballage du projecteur ARVADIS 400W"
+    },
+    {
+      "image": "p03.jpg",
+      "alt": "Face avant du projecteur 400W"
+    },
+    {
+      "image": "p04.jpg",
+      "alt": "Projecteur 400W vu de côté"
+    },
+    {
+      "image": "p05.jpg",
+      "alt": "Dos du projecteur en aluminium"
+    },
+    {
+      "image": "p06.jpg",
+      "alt": "Panneau solaire avec son câble"
+    },
+    {
+      "image": "p07.jpg",
+      "alt": "Télécommande du projecteur"
+    },
+    {
+      "image": "p08.jpg",
+      "alt": "Projecteur solaire fixé au mur"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Faut-il l’électricité de la maison ?",
+      "a": "Non. Le panneau recharge la batterie le jour et le projecteur éclaire la nuit, uniquement avec l’énergie solaire."
+    },
+    {
+      "q": "Combien de temps éclaire-t-il la nuit ?",
+      "a": "Jusqu’à 12 heures avec une charge complète. Placez le panneau en plein soleil, loin de l’ombre."
+    },
+    {
+      "q": "400W est-elle la puissance réelle ?",
+      "a": "400W est le nom commercial du modèle. La puissance nominale indiquée sur la fiche technique est de 40W."
+    },
+    {
+      "q": "Quel modèle choisir : 200W, 300W, 400W ou 600W ?",
+      "a": "200W pour une entrée ou une petite cour, 300W pour une entrée ou une terrasse, 400W pour une grande cour ou une ferme, et 600W pour un entrepôt ou un grand parking."
+    },
+    {
+      "q": "L’installation est-elle difficile ?",
+      "a": "Non, les accessoires de fixation sont fournis. La hauteur conseillée est de 2 à 4 mètres."
+    },
+    {
+      "q": "Quel est le délai de livraison au Maroc ?",
+      "a": "En général 24 à 48 heures selon la ville. Nous vous appelons avant l’envoi pour confirmer. La livraison est gratuite."
+    },
+    {
+      "q": "Comment se passe le paiement ?",
+      "a": "Vous payez en espèces à la livraison, après avoir reçu et vu le produit. Aucun paiement en ligne."
+    }
+  ],
+  "retarget": "Projecteur solaire **ARVADIS 400W** : garantie 3 ans, livraison gratuite et paiement à la livraison.",
+  "home": {
+    "category": "lighting",
+    "tag": "Grands espaces",
+    "text": "Autonomie jusqu’à 12 heures, aluminium IP66, télécommande, garantie 3 ans."
+  }
+}
