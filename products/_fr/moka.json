@@ -1,0 +1,147 @@
+{
+  "name": "Caméra solaire Moka 4G",
+  "orderName": "كاميرا موكا",
+  "source": "moka",
+  "unit": [
+    "caméra",
+    "caméras"
+  ],
+  "video": "AXrLR9arNs0",
+  "title": "Caméra solaire 4G 12MP double objectif au Maroc | Moka",
+  "description": "Caméra de surveillance solaire 4G Moka à {price} DH : 12MP, double objectif, V380 Pro, batterie 8000mAh, IP66. Livraison gratuite, paiement à la livraison.",
+  "hero": {
+    "image": "g2.jpeg",
+    "alt": "Caméra solaire 4G Moka installée à l’entrée d’une villa"
+  },
+  "headline": "Caméra solaire **Moka 4G** : double objectif 12MP, sans fil et sans électricité",
+  "subtitle": "Surveillez votre maison, votre ferme ou votre magasin depuis le téléphone avec une simple carte SIM 4G. Panneaux solaires **18W** et batterie **8000mAh**.",
+  "badges": [
+    "📶 4G, sans WiFi",
+    "📷 12MP",
+    "☀️ Solaire 18W",
+    "🌧️ IP66"
+  ],
+  "features": {
+    "title": "Pourquoi choisir la caméra Moka ?",
+    "items": [
+      {
+        "image": "2-lenses.jpg",
+        "title": "Deux objectifs, deux écrans",
+        "text": "Un objectif fixe pour la vue générale et un objectif **PTZ** qui suit le mouvement jusqu’à **355°**. L’application **V380 Pro** affiche les deux images en même temps."
+      },
+      {
+        "image": "Solar-Panels.jpg",
+        "title": "Solaire 18W + batterie 8000mAh",
+        "text": "Deux panneaux solaires de **18W** au total et une batterie **8000mAh** pour travailler jour et nuit. Recharge possible en **USB 5V**."
+      },
+      {
+        "image": "motion.webp",
+        "title": "Détection humaine PIR",
+        "text": "Le capteur PIR réagit à la chaleur du corps pour réduire les fausses alertes. La caméra enregistre et vous envoie une notification."
+      },
+      {
+        "image": "Night-Vision.webp",
+        "title": "Vision nocturne jusqu’à 30 m",
+        "text": "Vision nocturne **IR-Cut** en couleur ou en noir et blanc, jusqu’à environ **30 mètres**, dans un boîtier **IP66**."
+      }
+    ]
+  },
+  "specs": [
+    [
+      "Résolution",
+      "12MP"
+    ],
+    [
+      "Objectifs",
+      "Double : un fixe + un PTZ mobile"
+    ],
+    [
+      "Affichage",
+      "Double écran dans V380 Pro"
+    ],
+    [
+      "Panneaux solaires",
+      "2 panneaux, 18W au total"
+    ],
+    [
+      "Batterie",
+      "8000mAh rechargeable (+ USB 5V)"
+    ],
+    [
+      "Connexion",
+      "4G avec carte SIM"
+    ],
+    [
+      "Application",
+      "V380 / V380 Pro (Android et iOS)"
+    ],
+    [
+      "Vision nocturne",
+      "IR-Cut, jusqu’à environ 30 m"
+    ],
+    [
+      "Protection",
+      "IP66, usage extérieur"
+    ]
+  ],
+  "galleryLead": "La caméra Moka en situation 👇",
+  "gallery": [
+    {
+      "image": "g1.jpeg",
+      "alt": "Caméra solaire Moka dans un champ d’oliviers"
+    },
+    {
+      "image": "g2.jpeg",
+      "alt": "Caméra solaire Moka à l’entrée d’une villa"
+    },
+    {
+      "image": "g3.jpeg",
+      "alt": "Caméra solaire Moka sur un toit"
+    },
+    {
+      "image": "g4.jpeg",
+      "alt": "Caméra solaire Moka dans une ferme"
+    }
+  ],
+  "faq": [
+    {
+      "q": "La caméra Moka fonctionne-t-elle en WiFi ?",
+      "a": "Non. Cette offre concerne la **version 4G** uniquement, avec carte SIM, pour les fermes et les endroits sans internet fixe."
+    },
+    {
+      "q": "Enregistre-t-elle 24h/24 ?",
+      "a": "Par défaut, elle enregistre quand le capteur PIR détecte un mouvement, pour économiser la batterie. L’enregistrement continu s’active dans les réglages, mais il vide la batterie plus vite."
+    },
+    {
+      "q": "Quelle application utiliser ?",
+      "a": "**V380** ou **V380 Pro**, gratuites sur Google Play et l’App Store."
+    },
+    {
+      "q": "Peut-on parler à travers la caméra ?",
+      "a": "Oui, elle a un micro et un haut-parleur intégrés, utilisables depuis l’application."
+    },
+    {
+      "q": "Comment bien démarrer la première fois ?",
+      "a": "Chargez complètement la batterie, puis insérez la carte mémoire et la carte SIM **avant** d’allumer la caméra."
+    },
+    {
+      "q": "Y a-t-il une garantie ?",
+      "a": "Oui : garantie Prumysl contre les défauts de fabrication, avec une assistance par téléphone et WhatsApp."
+    },
+    {
+      "q": "Quel est le délai de livraison au Maroc ?",
+      "a": "En général 24 à 48 heures selon la ville. Nous vous appelons avant l’envoi pour confirmer. La livraison est gratuite."
+    },
+    {
+      "q": "Comment se passe le paiement ?",
+      "a": "Vous payez en espèces à la livraison, après avoir reçu et vu le produit. Aucun paiement en ligne."
+    }
+  ],
+  "retarget": "Caméra solaire **Moka 4G** : double objectif, V380 Pro et paiement à la livraison.",
+  "home": {
+    "category": "cameras",
+    "tag": "4G",
+    "image": "g2.jpeg",
+    "text": "Double objectif 12MP, V380 Pro, panneaux 18W et batterie 8000mAh."
+  }
+}

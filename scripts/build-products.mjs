@@ -9,12 +9,18 @@
  *
  * Each product becomes a page at https://prumysl.cc/<slug>/ with the same design, order form, tracking
  * (Meta, TikTok, Google Ads) and thank-you page as Guard Corps. Orders go to the main store's Google Sheet.
- * Existing hand-made pages (moka, guard-corps, …) are never touched: a folder is only written when it was
- * made by this script (it holds .built-by-products).
+ * Hand-made pages (moka, guard-corps, …) are never rebuilt: a folder is only written when it was made by this
+ * script (it holds .built-by-products). Only the parts between <!-- seo:… --> marks are updated in them.
+ *
+ * It also makes, for Google (see scripts/seo.mjs):
+ *   /fr/ and /fr/<slug>/   the French pages, from products/_fr/<slug>.json (the price always comes from the Arabic page)
+ *   sitemap.xml            the list of pages Google should show
+ *   the Arabic ⇄ French links and the « other products » links on every product page
  */
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { buildSeo, stripMarks } from './seo.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(ROOT, 'products');
@@ -24,13 +30,15 @@ const SITE = 'https://prumysl.cc';
 const HOME_START = '<!-- products:auto:start -->';
 const HOME_END = '<!-- products:auto:end -->';
 
+let LANG = 'ar';   // 'fr' while a French page is being made
+
 // ---------- small helpers ----------
 const read = (p) => fs.readFileSync(p, 'utf8');
 const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // text with **bold** → HTML (everything else escaped)
 // Latin words and numbers inside Arabic text (« 18V · 2.0Ah », « AS-768 ») are kept in their own order with <bdi>
 const bidi = (h) => h.replace(/(&[a-z#0-9]+;)|([A-Za-z0-9][A-Za-z0-9 .·×+\/-]*[A-Za-z0-9%]|[A-Za-z0-9])/g, (m, ent) => (ent ? m : '<bdi>' + m + '</bdi>'));
-const rich = (s) => bidi(esc(s)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
+const rich = (s) => (LANG === 'ar' ? bidi(esc(s)) : esc(s)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
 const plain = (s) => String(s == null ? '' : s).replace(/\*\*/g, '');
 const js = (s) => JSON.stringify(String(s == null ? '' : s));
 function between(text, start, end, label) {
@@ -75,31 +83,33 @@ function load(folder) {
 
 // ---------- the product page ----------
 function pageHtml(p, base) {
-  const url = SITE + '/' + p.slug + '/';
-  const img = url + 'images/' + p.hero.image;
+  const url = SITE + '/' + (p.path || p.slug) + '/';
+  const img = SITE + '/' + p.slug + '/images/' + p.hero.image;
+  const brand = p.brand || 'Prumysl';
+  const fullName = plain(p.name).includes(brand) ? plain(p.name) : brand + ' ' + plain(p.name);
   const price = p.price;
   const pixels = between(base, '    <script>\n    !function(f,b,e,v,n,t,s)', '    </style>', 'the tracking scripts and styles');
-  const topOfBody = between(base, '    <a class="skip-link"', '    <main id="main-content">', 'the top bar and header');
+  const topOfBody = stripMarks(between(base, '    <a class="skip-link"', '    <main id="main-content">', 'the top bar and header'));
   const footer = between(base, '    </main>', '    <script src="js/load-orders-backend.js"></script>', 'the footer');
   let script = between(base, '    <script>\n        const MOKA_TTQ_CONTENT_ID', '    </script>', 'the order script');
   // the order script: same tracking, this product's id, name, price and source
   script = script
     .split("'GUARD-CORPS-4G-TRIPLE'").join(js(p.sku).replace(/"/g, "'"))
-    .split("'Prumysl Guard Corps'").join(js('Prumysl ' + plain(p.name)))
-    .split("product: 'كاميرا Guard Corps',").join('product: ' + js(p.name) + ',\n                    source: ' + js(p.slug) + ',')
-    .split("prumyslSetOrderPending('guard-corps')").join('prumyslSetOrderPending(' + js(p.slug) + ')')
+    .split("'Prumysl Guard Corps'").join(js(fullName))
+    .split("product: 'كاميرا Guard Corps',").join('product: ' + js(p.orderName || p.name) + ',\n                    source: ' + js(p.source || p.slug) + ',')
+    .split("prumyslSetOrderPending('guard-corps')").join('prumyslSetOrderPending(' + js(p.source || p.slug) + ')')
     .split("'prumysl-guard-corps|'").join(js('prumysl-' + p.slug + '|'))
     .replace(/\b999\b/g, String(price));
-  if (script.indexOf('source: ' + js(p.slug)) < 0 || /GUARD-CORPS-4G-TRIPLE|'guard-corps'|prumysl-guard-corps/.test(script)) throw new Error('guard-corps order script changed: update scripts/build-products.mjs');
+  if (script.indexOf('source: ' + js(p.source || p.slug)) < 0 || (p.source !== 'guard-corps' && /GUARD-CORPS-4G-TRIPLE|'guard-corps'|prumysl-guard-corps/.test(script))) throw new Error('guard-corps order script changed: update scripts/build-products.mjs');
 
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'Organization', '@id': SITE + '/#organization', name: 'Prumysl', url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/images/logo.svg' }, areaServed: { '@type': 'Country', name: 'Morocco' } },
-      { '@type': 'WebPage', '@id': url + '#webpage', url: url, name: plain(p.title), description: plain(p.description), inLanguage: 'ar', about: { '@id': url + '#product' }, primaryImageOfPage: { '@type': 'ImageObject', url: img } },
-      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Prumysl', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: plain(p.name), item: url }] },
-      { '@type': 'Product', '@id': url + '#product', name: 'Prumysl ' + plain(p.name), description: plain(p.description), image: [img], brand: { '@type': 'Brand', name: 'Prumysl' }, sku: p.sku,
-        offers: { '@type': 'Offer', url: url, priceCurrency: 'MAD', price: String(price), availability: 'https://schema.org/InStock', priceValidUntil: (new Date().getFullYear() + 1) + '-12-31', seller: { '@id': SITE + '/#organization' } } },
+      { '@type': 'WebPage', '@id': url + '#webpage', url: url, name: plain(p.title), description: plain(p.description), inLanguage: LANG, about: { '@id': url + '#product' }, primaryImageOfPage: { '@type': 'ImageObject', url: img } },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Prumysl', item: SITE + (LANG === 'fr' ? '/fr/' : '/') }, { '@type': 'ListItem', position: 2, name: plain(p.name), item: url }] },
+      { '@type': 'Product', '@id': url + '#product', name: fullName, description: plain(p.description), image: [img].concat((p.gallery || []).map((g) => SITE + '/' + p.slug + '/images/' + g.image).filter((x) => x !== img)).slice(0, 6), brand: { '@type': 'Brand', name: brand }, sku: p.sku,
+        offers: { '@type': 'Offer', url: url, priceCurrency: 'MAD', price: String(price), availability: 'https://schema.org/InStock', priceValidUntil: (new Date().getFullYear() + 1) + '-12-31', itemCondition: 'https://schema.org/NewCondition', seller: { '@id': SITE + '/#organization' } } },
       { '@type': 'FAQPage', mainEntity: p.faq.map((f) => ({ '@type': 'Question', name: plain(f.q), acceptedAnswer: { '@type': 'Answer', text: plain(f.a) } })) }
     ]
   };
@@ -243,7 +253,7 @@ ${form('main-order-form', 'تأكيد الطلب الآن ✅ — الدفع ع�
 ${p.features.lead ? '\n            <p class="section-lead">\n                ' + rich(p.features.lead) + '\n            </p>\n' : ''}
             <div class="features-grid">
 ${p.features.items.map((f) => `                <div class="feature-box">
-${f.image ? '                    <div class="feature-img"><img src="images/' + esc(f.image) + '" alt="' + esc(plain(f.title)) + '"></div>\n' : ''}                    <h3>${rich(f.title)}</h3>
+${f.image ? '                    <div class="feature-img"><img src="images/' + esc(f.image) + '" alt="' + esc(plain(f.title).replace(/^[^\p{L}\p{N}]+/u, '') + ' — ' + plain(p.name)) + '" loading="lazy" decoding="async"></div>\n' : ''}                    <h3>${rich(f.title)}</h3>
                     <p>${rich(f.text)}</p>
                 </div>`).join('\n\n')}
             </div>
@@ -479,4 +489,8 @@ for (const p of todo) {
   console.log('✓ ' + p.name + ' → /' + p.slug + '/  (' + p.price + ' درهم)');
 }
 updateHome(all);
+const withLang = (lang, fn) => { LANG = lang; try { return fn(); } finally { LANG = 'ar'; } };
+const french = buildSeo({ ROOT, SITE, SRC, products: all, esc, plain,
+  page: (p) => withLang('fr', () => pageHtml(p, base)), thankYou: (p) => withLang('fr', () => thankYouHtml(p, baseTy)) });
+console.log('✓ ' + french + ' French page(s) → /fr/   ✓ sitemap.xml');
 console.log('\nDone: ' + todo.length + ' page(s). Preview: npm run serve, then open http://localhost:8765/' + (todo[0] ? todo[0].slug + '/' : ''));

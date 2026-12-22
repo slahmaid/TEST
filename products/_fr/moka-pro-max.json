@@ -1,0 +1,131 @@
+{
+  "name": "Caméra solaire Moka Pro Max 4G",
+  "orderName": "موكا برو ماكس",
+  "source": "moka-pro-max",
+  "unit": [
+    "caméra",
+    "caméras"
+  ],
+  "video": "Uet1mju1B18",
+  "title": "Caméra solaire 4G zoom 10× au Maroc | Moka Pro Max",
+  "description": "Caméra de surveillance solaire 4G à {price} DH : 3 objectifs PTZ, zoom optique 10×, vision nocturne en couleur. Livraison gratuite, paiement à la livraison.",
+  "hero": {
+    "image": "G-2.jpg",
+    "alt": "Caméra solaire 4G Moka Pro Max installée sur un mur"
+  },
+  "headline": "Caméra solaire **Moka Pro Max 4G** : 3 objectifs et zoom optique 10×",
+  "subtitle": "Protégez votre maison, votre villa ou votre magasin sans câble électrique et suivez tout en direct depuis le téléphone.",
+  "badges": [
+    "📶 4G, sans WiFi",
+    "🔍 Zoom optique 10×",
+    "🌙 Nuit en couleur",
+    "☀️ Double panneau"
+  ],
+  "features": {
+    "title": "Pourquoi choisir la Moka Pro Max ?",
+    "items": [
+      {
+        "image": "F-1.jpg",
+        "title": "3 objectifs, 2 angles de vue",
+        "text": "Un objectif fixe en haut, un objectif PTZ mobile en bas, et un objectif central réservé au zoom **optique** 10×."
+      },
+      {
+        "image": "F-2.jpg",
+        "title": "Double panneau solaire",
+        "text": "Deux panneaux solaires pour garder la batterie chargée, même par temps nuageux."
+      },
+      {
+        "image": "F-3.webp",
+        "title": "Zoom optique 10×",
+        "text": "Un objectif dédié au zoom : vous voyez les détails lointains sans perdre en netteté."
+      },
+      {
+        "image": "F-4.webp",
+        "title": "Vision nocturne en couleur",
+        "text": "Une image claire et en couleur, même dans l’obscurité."
+      }
+    ]
+  },
+  "specs": [
+    [
+      "Objectifs",
+      "3 : fixe, PTZ mobile et zoom"
+    ],
+    [
+      "Zoom",
+      "Optique 10×"
+    ],
+    [
+      "Connexion",
+      "4G avec carte SIM"
+    ],
+    [
+      "Alimentation",
+      "2 panneaux solaires et batterie intégrée"
+    ],
+    [
+      "Vision nocturne",
+      "En couleur"
+    ],
+    [
+      "Usage",
+      "Extérieur : villa, ferme, magasin"
+    ]
+  ],
+  "galleryLead": "La Moka Pro Max de près et en situation 👇",
+  "gallery": [
+    {
+      "image": "G-1.jpg",
+      "alt": "Objectifs de la caméra Moka Pro Max"
+    },
+    {
+      "image": "G-2.jpg",
+      "alt": "Moka Pro Max sur le mur d’une villa"
+    },
+    {
+      "image": "G-4.jpg",
+      "alt": "Moka Pro Max dans une ferme"
+    },
+    {
+      "image": "G-3.jpg",
+      "alt": "Moka Pro Max la nuit avec ses projecteurs allumés"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Fonctionne-t-elle sans soleil ?",
+      "a": "Oui. La batterie et les deux panneaux lui permettent de travailler plusieurs jours, même par temps nuageux."
+    },
+    {
+      "q": "A-t-elle besoin du WiFi ?",
+      "a": "Non. La Moka Pro Max fonctionne uniquement avec une carte SIM **4G**. Elle convient aux fermes et aux endroits sans routeur."
+    },
+    {
+      "q": "Faut-il un technicien pour l’installer ?",
+      "a": "Non. Elle est livrée avec ses accessoires et une notice claire. Vous la fixez, puis vous surveillez depuis le téléphone."
+    },
+    {
+      "q": "Quelle différence avec une caméra branchée sur secteur ?",
+      "a": "La caméra solaire n’a pas besoin de câble électrique : elle se recharge au soleil et stocke l’énergie dans sa batterie. C’est plus pratique pour une ferme ou un terrain isolé."
+    },
+    {
+      "q": "Comment voir l’image sur le téléphone ?",
+      "a": "Installez l’application indiquée dans la notice et reliez la caméra. Vous voyez ensuite le direct, les enregistrements et les alertes de mouvement."
+    },
+    {
+      "q": "Quel est le délai de livraison au Maroc ?",
+      "a": "En général 24 à 48 heures selon la ville. Nous vous appelons avant l’envoi pour confirmer. La livraison est gratuite."
+    },
+    {
+      "q": "Comment se passe le paiement ?",
+      "a": "Vous payez en espèces à la livraison, après avoir reçu et vu le produit. Aucun paiement en ligne."
+    }
+  ],
+  "retarget": "Caméra solaire **Moka Pro Max** : zoom optique 10×, 4G et paiement à la livraison.",
+  "home": {
+    "category": "cameras",
+    "tag": "La plus vendue",
+    "image": "G-2.jpg",
+    "text": "3 objectifs PTZ, zoom optique 10×, 4G, vision nocturne en couleur."
+  }
+}
