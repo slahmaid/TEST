@@ -1,7 +1,7 @@
 /* --- 1. RESET & BASE --- */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
-    font-family: 'Cairo', sans-serif;
+    font-family: 'Cairo', 'Cairo Fallback', sans-serif;
     background-color: #f9f9f9;
     color: #333;
     overflow-x: hidden;
@@ -81,7 +81,7 @@ a { text-decoration: none; color: inherit; }
 .section-subtitle { text-align: center; color: #666; margin-bottom: 50px; font-size: 1.1rem; }
 .feature-row { display: flex; flex-direction: column; gap: 30px; margin-bottom: 60px; align-items: center; }
 .feature-row:last-child { margin-bottom: 0; }
-.feature-text h3 { font-size: 1.5rem; color: #e63946; margin-bottom: 15px; font-weight: 700; }
+.feature-text h3 { font-size: 1.5rem; color: #d62839; margin-bottom: 15px; font-weight: 700; }
 .feature-text p { color: #555; margin-bottom: 15px; }
 .feature-image img { width: 100%; max-width: 500px; height: auto; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); display: block; margin: 0 auto; }
 
@@ -112,7 +112,7 @@ a { text-decoration: none; color: inherit; }
 .faq-item { background-color: #fff; margin-bottom: 15px; border-radius: 8px; border: 1px solid #e1e1e1; overflow: hidden; }
 .faq-item summary { padding: 15px 20px; font-weight: 700; font-size: 1.1rem; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; color: #1a1a1a; transition: background-color 0.2s; }
 .faq-item summary:hover { background-color: #fafafa; }
-.faq-item summary::after { content: '+'; font-size: 1.5rem; color: #e63946; font-weight: bold; }
+.faq-item summary::after { content: '+'; font-size: 1.5rem; color: #d62839; font-weight: bold; }
 .faq-item[open] summary::after { content: '-'; }
 .faq-content { padding: 0 20px 20px 20px; color: #555; line-height: 1.6; border-top: 1px solid #f0f0f0; }
 
@@ -128,20 +128,20 @@ a { text-decoration: none; color: inherit; }
 .offer-card input[type="radio"] { display: none; }
 .card-inner { border: 2px solid #eee; border-radius: 10px; padding: 10px; text-align: center; transition: 0.3s; background: #fff; height: 100%; }
 .card-image img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
-.offer-card input:checked + .card-inner { border-color: #e63946; background-color: #fff5f5; box-shadow: 0 0 10px rgba(230, 57, 70, 0.2); }
+.offer-card input:checked + .card-inner { border-color: #d62839; background-color: #fff5f5; box-shadow: 0 0 10px rgba(230, 57, 70, 0.2); }
 .badge { position: absolute; top: -10px; right: -5px; background: #333; color: #fff; font-size: 12px; padding: 4px 10px; border-radius: 20px; font-weight: bold; }
-.badge.best-value { background: #e63946; }
+.badge.best-value { background: #d62839; }
 .card-details h4 { font-size: 15px; margin-bottom: 5px; }
 .price-box { margin: 5px 0; }
-.old-price { text-decoration: line-through; color: #999; font-size: 13px; display: block;}
-.new-price { color: #e63946; font-weight: 800; font-size: 18px; }
+.old-price { text-decoration: line-through; color: #6b6b6b; font-size: 13px; display: block;}
+.new-price { color: #d62839; font-weight: 800; font-size: 18px; }
 .gift-text { font-size: 12px; color: #28a745; font-weight: 700; }
 .input-group { margin-bottom: 20px; }
 .input-group label { display: block; margin-bottom: 8px; font-weight: 700; color: #444; }
-.input-group input { width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 6px; font-family: 'Cairo', sans-serif; font-size: 16px; }
-.input-group input:focus { outline: none; border-color: #e63946; box-shadow: 0 0 5px rgba(230, 57, 70, 0.2); }
-.btn-primary, .btn-submit { background-color: #e63946; color: #fff; text-decoration: none; padding: 12px 25px; border-radius: 6px; font-weight: 700; font-size: 16px; transition: 0.3s; border: none; cursor: pointer; display: inline-block; }
-.btn-hero { padding: 15px 40px; font-size: 18px; border: 2px solid #e63946; }
+.input-group input { width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 6px; font-family: 'Cairo', 'Cairo Fallback', sans-serif; font-size: 16px; }
+.input-group input:focus { outline: none; border-color: #d62839; box-shadow: 0 0 5px rgba(230, 57, 70, 0.2); }
+.btn-primary, .btn-submit { background-color: #d62839; color: #fff; text-decoration: none; padding: 12px 25px; border-radius: 6px; font-weight: 700; font-size: 16px; transition: 0.3s; border: none; cursor: pointer; display: inline-block; }
+.btn-hero { padding: 15px 40px; font-size: 18px; border: 2px solid #d62839; }
 .btn-primary:hover, .btn-submit:hover { background-color: #d62839; transform: translateY(-2px); }
 .btn-submit { width: 100%; padding: 15px; font-size: 18px; margin-top: 10px; animation: pulse 2s infinite; }
 @keyframes pulse {
@@ -204,7 +204,7 @@ a { text-decoration: none; color: inherit; }
 }
 
 .footer-menu a:hover {
-    color: #e63946;
+    color: #d62839;
     transform: translateY(-2px);
 }
 
@@ -232,7 +232,7 @@ a { text-decoration: none; color: inherit; }
 }
 
 .footer-copyright p {
-    color: #444;
+    color: #9a9a9a;
     font-size: 13px;
     margin: 0;
 }
@@ -312,7 +312,7 @@ a { text-decoration: none; color: inherit; }
 .product-item:hover {
     transform: translateY(-5px);
     box-shadow: 0 15px 30px rgba(0,0,0,0.1);
-    border-color: #e63946;
+    border-color: #d62839;
 }
 
 .product-tag {
@@ -336,7 +336,7 @@ a { text-decoration: none; color: inherit; }
     }
 }
 
-.product-tag.best-seller { background-color: #e63946; } /* Red */
+.product-tag.best-seller { background-color: #d62839; } /* Red */
 .product-tag.new-arrival { background-color: #2a9d8f; } /* Teal */
 .product-tag.popular { background-color: #f4a261; }     /* Orange */
 
@@ -389,7 +389,7 @@ a { text-decoration: none; color: inherit; }
 
 .product-price {
     font-size: 1.4rem;
-    color: #e63946;
+    color: #d62839;
     font-weight: 800;
     margin-bottom: 20px;
 }
@@ -407,7 +407,7 @@ a { text-decoration: none; color: inherit; }
 }
 
 .btn-view:hover {
-    background-color: #e63946;
+    background-color: #d62839;
 }
 
 /* --- 12. BENEFITS SECTION (Homepage) --- */
@@ -489,15 +489,6 @@ a { text-decoration: none; color: inherit; }
 }
 
 /* --- PERFORMANCE OPTIMIZATIONS --- */
-/* Lazy loading image styles */
-img[loading="lazy"] {
-    opacity: 0;
-    transition: opacity 0.3s;
-}
-img[loading="lazy"].loaded {
-    opacity: 1;
-}
-
 /* Optimize font rendering */
 body {
     -webkit-font-smoothing: antialiased;

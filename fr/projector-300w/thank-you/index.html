@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- speed:icon --><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta name="robots" content="noindex, nofollow">
 
     <title>Merci pour votre commande | Prumysl</title>
@@ -11,9 +13,8 @@
 
     <meta name="theme-color" content="#202895">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <style>@font-face{font-family:Cairo;font-weight:400 800;font-display:swap;src:url(/fonts/cairo-arabic.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:Cairo;font-weight:400 800;font-display:swap;src:url(/fonts/cairo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-200B,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Cairo;font-weight:400 800;font-display:swap;src:url(/fonts/cairo-latin-ext.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4}@font-face{font-family:"Cairo Fallback";font-weight:400;src:local(Arial),local(Arial),local(Roboto);size-adjust:129%;ascent-override:101.0%;descent-override:44.3%;line-gap-override:0%;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:"Cairo Fallback";font-weight:400;src:local(Arial),local(Arial),local(Roboto);size-adjust:92%;ascent-override:141.6%;descent-override:62.1%;line-gap-override:0%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-200B,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:"Cairo Fallback";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local(Roboto);size-adjust:137%;ascent-override:95.1%;descent-override:41.7%;line-gap-override:0%;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:"Cairo Fallback";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local(Roboto);size-adjust:89%;ascent-override:146.4%;descent-override:64.2%;line-gap-override:0%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-200B,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:"Cairo Fallback";font-weight:800 900;src:local("Arial Bold"),local("Arial-BoldMT"),local(Roboto);size-adjust:142%;ascent-override:91.8%;descent-override:40.2%;line-gap-override:0%;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:"Cairo Fallback";font-weight:800 900;src:local("Arial Bold"),local("Arial-BoldMT"),local(Roboto);size-adjust:90%;ascent-override:144.8%;descent-override:63.4%;line-gap-override:0%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-200B,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
     <link rel="stylesheet" href="../../../guard-corps/css/style.css">
     <link rel="stylesheet" href="../../../css/thank-you-recommendations.css">
     <link rel="stylesheet" href="../../../css/social-footer.css">
@@ -49,10 +50,10 @@
             --accent-blue: #202895;
             --success-green: #28a745;
             --bg-light: #f8f9fa;
-            --danger-red: #e63946;
+            --danger-red: #d62839;
             --soft-blue: #f4f5ff;
         }
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', 'Cairo Fallback', sans-serif; }
         body { background: var(--bg-light); color: #111; line-height: 1.5; min-height: 100vh; display: flex; flex-direction: column; }
 
         .top-bar { background: var(--accent-blue); color: #fff; text-align: center; padding: 10px; font-size: 0.9rem; font-weight: 800; }
@@ -61,7 +62,7 @@
 
         header { background: #fff; border-bottom: 1px solid #eee; padding: 12px 0; }
         .header-inner { max-width: 700px; margin: 0 auto; padding: 0 15px; display: flex; justify-content: center; }
-        .logo-container { max-width: 140px; }
+        .logo-container { width: 140px; max-width: 140px; }
         .logo-container img { width: 100%; height: auto; display: block; }
 
         main { flex: 1; padding: 36px 15px 50px; }
@@ -170,7 +171,7 @@
             transition: transform .15s, filter .15s;
         }
         .cta-btn:active { transform: scale(0.98); }
-        .cta-btn--wa { background: #25d366; color: #fff; box-shadow: 0 4px 0 #1da851; }
+        .cta-btn--wa { background: #0b7f3f; color: #fff; box-shadow: 0 4px 0 #075a2c; }
         .cta-btn--call { background: var(--accent-blue); color: #fff; box-shadow: 0 4px 0 #151a5e; }
         .cta-btn--back {
             grid-column: 1 / -1;
@@ -198,7 +199,7 @@
             text-align: center;
         }
         .footer-logo { max-width: 120px; margin: 0 auto 16px; display: block; filter: none; opacity: 1; }
-        .copyright { font-size: .85rem; color: #aaa; }
+        .copyright { font-size: .85rem; color: #6b6b6b; }
 
         @media (max-width: 480px) {
             .success-card { padding: 26px 18px 22px; }
@@ -221,7 +222,7 @@
     <header>
         <div class="header-inner">
             <a href="../../" class="logo-container" aria-label="Prumysl — Accueil">
-                <img src="../../../projector-300w/images/logo.svg" alt="Prumysl" width="140" height="46">
+                <img src="../../../projector-300w/images/logo.svg" alt="Prumysl" width="140" height="50">
             </a>
         </div>
     </header>
@@ -237,7 +238,7 @@
                 </p>
 
                 <div class="product-thumb" id="productThumb">
-                    <img id="productThumbImg" src="../../../projector-300w/images/p02.jpg" alt="Projecteur solaire ARVADIS 300W" class="loaded" width="280" height="187">
+                    <img id="productThumbImg" src="../../../projector-300w/images/p02.jpg" alt="Projecteur solaire ARVADIS 300W" class="loaded" width="280" height="187" loading="lazy" decoding="async">
                 </div>
 
                 <div class="order-summary" id="orderSummary">
@@ -280,7 +281,7 @@
 
 
     <footer>
-        <img src="../../../projector-300w/images/logo.svg" alt="Prumysl" class="footer-logo" width="120" height="40">
+        <img src="../../../projector-300w/images/logo.svg" alt="Prumysl" class="footer-logo" width="120" height="43">
         <p class="copyright">&copy; 2026 Prumysl. Tous droits réservés.</p>
     </footer>
 

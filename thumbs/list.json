@@ -1,0 +1,1895 @@
+{
+"PE/images/Feature-2.jpeg": {
+"sha": "b8c5a89b844f",
+"width": 1200,
+"height": 1200,
+"files": [
+[
+"thumbs/PE/Feature-2.jpeg-480.webp",
+480
+],
+[
+"thumbs/PE/Feature-2.jpeg-800.webp",
+800
+]
+]
+},
+"PE/images/Feature-3.jpeg": {
+"sha": "78b0c39ffaa4",
+"width": 1200,
+"height": 1200,
+"files": [
+[
+"thumbs/PE/Feature-3.jpeg-480.webp",
+480
+],
+[
+"thumbs/PE/Feature-3.jpeg-800.webp",
+800
+]
+]
+},
+"PE/images/Feature-4.jpeg": {
+"sha": "63d6ab3e7ee9",
+"width": 1200,
+"height": 1200,
+"files": [
+[
+"thumbs/PE/Feature-4.jpeg-480.webp",
+480
+],
+[
+"thumbs/PE/Feature-4.jpeg-800.webp",
+800
+]
+]
+},
+"PE/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/PE/whatsapp.png-800.webp",
+128
+]
+]
+},
+"Projector2.0/images/300W.webp": {
+"sha": "6dc33240c4b7",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/Projector2.0/300W.webp-480.webp",
+480
+],
+[
+"thumbs/Projector2.0/300W.webp-800.webp",
+800
+]
+]
+},
+"Projector2.0/images/400W.webp": {
+"sha": "dcf7bed3746d",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/Projector2.0/400W.webp-480.webp",
+480
+],
+[
+"thumbs/Projector2.0/400W.webp-800.webp",
+800
+]
+]
+},
+"Projector2.0/images/Projector-solar.jpeg": {
+"sha": "a8f3bbcb90cf",
+"width": 1200,
+"height": 1200,
+"files": [
+[
+"thumbs/Projector2.0/Projector-solar.jpeg-480.webp",
+480
+],
+[
+"thumbs/Projector2.0/Projector-solar.jpeg-800.webp",
+800
+]
+]
+},
+"Projector2.0/images/holding-300w.webp": {
+"sha": "51594c14450c",
+"width": 2048,
+"height": 2048,
+"files": [
+[
+"thumbs/Projector2.0/holding-300w.webp-480.webp",
+480
+],
+[
+"thumbs/Projector2.0/holding-300w.webp-800.webp",
+800
+]
+]
+},
+"Projector2.0/images/remote.webp": {
+"sha": "6b7007733cd1",
+"width": 2048,
+"height": 2048,
+"files": [
+[
+"thumbs/Projector2.0/remote.webp-480.webp",
+480
+],
+[
+"thumbs/Projector2.0/remote.webp-800.webp",
+800
+]
+]
+},
+"Projector2.0/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/Projector2.0/whatsapp.png-800.webp",
+128
+]
+]
+},
+"guard-corps/images/G1.jpeg": {
+"sha": "17fcff149e53",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/guard-corps/G1.jpeg-480.webp",
+480
+],
+[
+"thumbs/guard-corps/G1.jpeg-800.webp",
+800
+]
+]
+},
+"guard-corps/images/G2.jpeg": {
+"sha": "09336b5dbac4",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/guard-corps/G2.jpeg-480.webp",
+480
+],
+[
+"thumbs/guard-corps/G2.jpeg-800.webp",
+800
+]
+]
+},
+"guard-corps/images/G3.jpeg": {
+"sha": "b256181c02f7",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/guard-corps/G3.jpeg-480.webp",
+480
+],
+[
+"thumbs/guard-corps/G3.jpeg-800.webp",
+800
+]
+]
+},
+"guard-corps/images/G4.jpeg": {
+"sha": "69150abf52c6",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/guard-corps/G4.jpeg-480.webp",
+480
+],
+[
+"thumbs/guard-corps/G4.jpeg-800.webp",
+800
+]
+]
+},
+"guard-corps/images/Guardcorp.jpeg": {
+"sha": "365536385b85",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/guard-corps/Guardcorp.jpeg-480.webp",
+480
+],
+[
+"thumbs/guard-corps/Guardcorp.jpeg-800.webp",
+800
+]
+]
+},
+"guard-corps/images/Solar-Panels.jpg": {
+"sha": "b5630fcbc947",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/guard-corps/Solar-Panels.jpg-480.webp",
+480
+],
+[
+"thumbs/guard-corps/Solar-Panels.jpg-800.webp",
+800
+]
+]
+},
+"guard-corps/images/lenses.jpeg": {
+"sha": "2a4b36b7bbf6",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/guard-corps/lenses.jpeg-480.webp",
+480
+],
+[
+"thumbs/guard-corps/lenses.jpeg-800.webp",
+800
+]
+]
+},
+"guard-corps/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/guard-corps/whatsapp.png-800.webp",
+128
+]
+]
+},
+"images/Home-Moka-Pro-Max.jpeg": {
+"sha": "9caf05d1eb0e",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/home/Home-Moka-Pro-Max.jpeg-480.webp",
+480
+],
+[
+"thumbs/home/Home-Moka-Pro-Max.jpeg-800.webp",
+800
+]
+]
+},
+"images/Home-Moka.jpeg": {
+"sha": "a3c86452194f",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/home/Home-Moka.jpeg-480.webp",
+480
+],
+[
+"thumbs/home/Home-Moka.jpeg-800.webp",
+800
+]
+]
+},
+"images/bundleMMPM300.jpeg": {
+"sha": "52f3847855fe",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/home/bundleMMPM300.jpeg-480.webp",
+480
+],
+[
+"thumbs/home/bundleMMPM300.jpeg-800.webp",
+800
+]
+]
+},
+"images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/home/whatsapp.png-800.webp",
+128
+]
+]
+},
+"moka-pro-max/images/300W.webp": {
+"sha": "6dc33240c4b7",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka-pro-max/300W.webp-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/300W.webp-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/400W.webp": {
+"sha": "dcf7bed3746d",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka-pro-max/400W.webp-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/400W.webp-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/Camera choice.png": {
+"sha": "e939743697e0",
+"width": 312,
+"height": 327,
+"files": [
+[
+"thumbs/moka-pro-max/Camera_choice.png-800.webp",
+312
+]
+]
+},
+"moka-pro-max/images/F-1.jpg": {
+"sha": "5ebb9b6620fa",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka-pro-max/F-1.jpg-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/F-1.jpg-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/F-2.jpg": {
+"sha": "b5630fcbc947",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka-pro-max/F-2.jpg-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/F-2.jpg-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/G-1.jpg": {
+"sha": "6552de03715b",
+"width": 943,
+"height": 943,
+"files": [
+[
+"thumbs/moka-pro-max/G-1.jpg-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/G-1.jpg-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/G-2.jpg": {
+"sha": "d6d8efe919ff",
+"width": 1200,
+"height": 1200,
+"files": [
+[
+"thumbs/moka-pro-max/G-2.jpg-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/G-2.jpg-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/G-3.jpg": {
+"sha": "674a63aaeb30",
+"width": 1200,
+"height": 1200,
+"files": [
+[
+"thumbs/moka-pro-max/G-3.jpg-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/G-3.jpg-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/G-4.jpg": {
+"sha": "af901bea3349",
+"width": 1200,
+"height": 1200,
+"files": [
+[
+"thumbs/moka-pro-max/G-4.jpg-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/G-4.jpg-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/Hero-mobile.jpeg": {
+"sha": "627557ff1a88",
+"width": 670,
+"height": 1200,
+"files": [
+[
+"thumbs/moka-pro-max/Hero-mobile.jpeg-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/Hero-mobile.jpeg-800.webp",
+670
+]
+]
+},
+"moka-pro-max/images/Hero.jpeg": {
+"sha": "a91a83a70422",
+"width": 1200,
+"height": 670,
+"files": [
+[
+"thumbs/moka-pro-max/Hero.jpeg-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/Hero.jpeg-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/MOKA.jpg": {
+"sha": "38c6c3b2f38a",
+"width": 1200,
+"height": 670,
+"files": [
+[
+"thumbs/moka-pro-max/MOKA.jpg-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/MOKA.jpg-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/Order Delivery.png": {
+"sha": "d54639ac04d5",
+"width": 392,
+"height": 402,
+"files": [
+[
+"thumbs/moka-pro-max/Order_Delivery.png-800.webp",
+392
+]
+]
+},
+"moka-pro-max/images/Order process.png": {
+"sha": "66ab9f8007f5",
+"width": 437,
+"height": 442,
+"files": [
+[
+"thumbs/moka-pro-max/Order_process.png-800.webp",
+437
+]
+]
+},
+"moka-pro-max/images/Page visit.png": {
+"sha": "35ccfa08bbaa",
+"width": 372,
+"height": 330,
+"files": [
+[
+"thumbs/moka-pro-max/Page_visit.png-800.webp",
+372
+]
+]
+},
+"moka-pro-max/images/Saqr.jpeg": {
+"sha": "bead26a498dc",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka-pro-max/Saqr.jpeg-480.webp",
+480
+],
+[
+"thumbs/moka-pro-max/Saqr.jpeg-800.webp",
+800
+]
+]
+},
+"moka-pro-max/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/moka-pro-max/whatsapp.png-800.webp",
+128
+]
+]
+},
+"moka/images/2-lenses.jpg": {
+"sha": "a4b7c67f7a58",
+"width": 826,
+"height": 1107,
+"files": [
+[
+"thumbs/moka/2-lenses.jpg-480.webp",
+480
+],
+[
+"thumbs/moka/2-lenses.jpg-800.webp",
+800
+]
+]
+},
+"moka/images/Moka-hero.jpeg": {
+"sha": "90232bbd6591",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka/Moka-hero.jpeg-480.webp",
+480
+],
+[
+"thumbs/moka/Moka-hero.jpeg-800.webp",
+800
+]
+]
+},
+"moka/images/Solar-Panels.jpg": {
+"sha": "b5630fcbc947",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka/Solar-Panels.jpg-480.webp",
+480
+],
+[
+"thumbs/moka/Solar-Panels.jpg-800.webp",
+800
+]
+]
+},
+"moka/images/g1.jpeg": {
+"sha": "58471e194271",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka/g1.jpeg-480.webp",
+480
+],
+[
+"thumbs/moka/g1.jpeg-800.webp",
+800
+]
+]
+},
+"moka/images/g2.jpeg": {
+"sha": "7778fc9b3233",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka/g2.jpeg-480.webp",
+480
+],
+[
+"thumbs/moka/g2.jpeg-800.webp",
+800
+]
+]
+},
+"moka/images/g3.jpeg": {
+"sha": "47f98e66b2b1",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka/g3.jpeg-480.webp",
+480
+],
+[
+"thumbs/moka/g3.jpeg-800.webp",
+800
+]
+]
+},
+"moka/images/g4.jpeg": {
+"sha": "eab6ddb1af90",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/moka/g4.jpeg-480.webp",
+480
+],
+[
+"thumbs/moka/g4.jpeg-800.webp",
+800
+]
+]
+},
+"moka/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/moka/whatsapp.png-800.webp",
+128
+]
+]
+},
+"petrol-sprayer/images/ad-01-hero.jpg": {
+"sha": "6882dacf94ee",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/petrol-sprayer/ad-01-hero.jpg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/ad-01-hero.jpg-800.webp",
+800
+]
+]
+},
+"petrol-sprayer/images/ad-02-in-the-box.jpg": {
+"sha": "ffd1c54fbda9",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/petrol-sprayer/ad-02-in-the-box.jpg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/ad-02-in-the-box.jpg-800.webp",
+800
+]
+]
+},
+"petrol-sprayer/images/ad-03-engine.jpg": {
+"sha": "2d4a6b34f411",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/petrol-sprayer/ad-03-engine.jpg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/ad-03-engine.jpg-800.webp",
+800
+]
+]
+},
+"petrol-sprayer/images/ad-04-pump.jpg": {
+"sha": "d0e69edb087e",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/petrol-sprayer/ad-04-pump.jpg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/ad-04-pump.jpg-800.webp",
+800
+]
+]
+},
+"petrol-sprayer/images/ad-05-pressure.jpg": {
+"sha": "36521b948793",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/petrol-sprayer/ad-05-pressure.jpg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/ad-05-pressure.jpg-800.webp",
+800
+]
+]
+},
+"petrol-sprayer/images/ad-06-packshot.jpg": {
+"sha": "a1f65140d0e8",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/petrol-sprayer/ad-06-packshot.jpg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/ad-06-packshot.jpg-800.webp",
+800
+]
+]
+},
+"petrol-sprayer/images/f1.jpeg": {
+"sha": "eedcc91c682c",
+"width": 900,
+"height": 900,
+"files": [
+[
+"thumbs/petrol-sprayer/f1.jpeg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/f1.jpeg-800.webp",
+800
+]
+]
+},
+"petrol-sprayer/images/f2.jpeg": {
+"sha": "a782d0e37c3f",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/petrol-sprayer/f2.jpeg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/f2.jpeg-800.webp",
+672
+]
+]
+},
+"petrol-sprayer/images/f3.jpeg": {
+"sha": "6184e47c7cdd",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/petrol-sprayer/f3.jpeg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/f3.jpeg-800.webp",
+672
+]
+]
+},
+"petrol-sprayer/images/f4.jpeg": {
+"sha": "7b3c3e3dc438",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/petrol-sprayer/f4.jpeg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/f4.jpeg-800.webp",
+672
+]
+]
+},
+"petrol-sprayer/images/g1.jpeg": {
+"sha": "6041fd73230b",
+"width": 900,
+"height": 900,
+"files": [
+[
+"thumbs/petrol-sprayer/g1.jpeg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/g1.jpeg-800.webp",
+800
+]
+]
+},
+"petrol-sprayer/images/g2.jpeg": {
+"sha": "3bc65670bf77",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/petrol-sprayer/g2.jpeg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/g2.jpeg-800.webp",
+672
+]
+]
+},
+"petrol-sprayer/images/g3.jpeg": {
+"sha": "92c4b2fa30f3",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/petrol-sprayer/g3.jpeg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/g3.jpeg-800.webp",
+672
+]
+]
+},
+"petrol-sprayer/images/g4.jpeg": {
+"sha": "311f8d6809be",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/petrol-sprayer/g4.jpeg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/g4.jpeg-800.webp",
+672
+]
+]
+},
+"petrol-sprayer/images/hero.jpeg": {
+"sha": "4a804f598c42",
+"width": 1600,
+"height": 1066,
+"files": [
+[
+"thumbs/petrol-sprayer/hero.jpeg-480.webp",
+480
+],
+[
+"thumbs/petrol-sprayer/hero.jpeg-800.webp",
+800
+]
+]
+},
+"petrol-sprayer/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/petrol-sprayer/whatsapp.png-800.webp",
+128
+]
+]
+},
+"projector-200w/images/p01.jpg": {
+"sha": "702ddff5178f",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-200w/p01.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-200w/p01.jpg-800.webp",
+800
+]
+]
+},
+"projector-200w/images/p02.jpg": {
+"sha": "2669e948bcce",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-200w/p02.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-200w/p02.jpg-800.webp",
+800
+]
+]
+},
+"projector-200w/images/p03.jpg": {
+"sha": "46dbbbbbb59f",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-200w/p03.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-200w/p03.jpg-800.webp",
+800
+]
+]
+},
+"projector-200w/images/p04.jpg": {
+"sha": "c7977785a18b",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-200w/p04.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-200w/p04.jpg-800.webp",
+800
+]
+]
+},
+"projector-200w/images/p05.jpg": {
+"sha": "e9363ca19e1a",
+"width": 750,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-200w/p05.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-200w/p05.jpg-800.webp",
+750
+]
+]
+},
+"projector-200w/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/projector-200w/whatsapp.png-800.webp",
+128
+]
+]
+},
+"projector-300w/images/p02.jpg": {
+"sha": "7127e20e1f3f",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-300w/p02.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-300w/p02.jpg-800.webp",
+800
+]
+]
+},
+"projector-300w/images/p03.jpg": {
+"sha": "449187755d70",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-300w/p03.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-300w/p03.jpg-800.webp",
+800
+]
+]
+},
+"projector-300w/images/p04.jpg": {
+"sha": "64fb50cb8b02",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-300w/p04.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-300w/p04.jpg-800.webp",
+800
+]
+]
+},
+"projector-300w/images/p05.jpg": {
+"sha": "6e8ce12d34c5",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-300w/p05.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-300w/p05.jpg-800.webp",
+800
+]
+]
+},
+"projector-300w/images/p06.jpg": {
+"sha": "b5db7072d3fb",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-300w/p06.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-300w/p06.jpg-800.webp",
+800
+]
+]
+},
+"projector-300w/images/p07.jpg": {
+"sha": "f1730714f981",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-300w/p07.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-300w/p07.jpg-800.webp",
+800
+]
+]
+},
+"projector-300w/images/p08.jpg": {
+"sha": "68cba5924522",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-300w/p08.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-300w/p08.jpg-800.webp",
+800
+]
+]
+},
+"projector-300w/images/p09.jpg": {
+"sha": "989067825305",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-300w/p09.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-300w/p09.jpg-800.webp",
+800
+]
+]
+},
+"projector-300w/images/p10.jpg": {
+"sha": "1fae243f2de1",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-300w/p10.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-300w/p10.jpg-800.webp",
+800
+]
+]
+},
+"projector-300w/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/projector-300w/whatsapp.png-800.webp",
+128
+]
+]
+},
+"projector-400w/images/p01.jpg": {
+"sha": "d627fc5dd733",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-400w/p01.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-400w/p01.jpg-800.webp",
+800
+]
+]
+},
+"projector-400w/images/p02.jpg": {
+"sha": "43cf345d946b",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-400w/p02.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-400w/p02.jpg-800.webp",
+800
+]
+]
+},
+"projector-400w/images/p03.jpg": {
+"sha": "7b9e7ed99e27",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-400w/p03.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-400w/p03.jpg-800.webp",
+800
+]
+]
+},
+"projector-400w/images/p04.jpg": {
+"sha": "5de0124c9d09",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-400w/p04.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-400w/p04.jpg-800.webp",
+800
+]
+]
+},
+"projector-400w/images/p05.jpg": {
+"sha": "b5db7072d3fb",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-400w/p05.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-400w/p05.jpg-800.webp",
+800
+]
+]
+},
+"projector-400w/images/p06.jpg": {
+"sha": "68cba5924522",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-400w/p06.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-400w/p06.jpg-800.webp",
+800
+]
+]
+},
+"projector-400w/images/p07.jpg": {
+"sha": "f1730714f981",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-400w/p07.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-400w/p07.jpg-800.webp",
+800
+]
+]
+},
+"projector-400w/images/p08.jpg": {
+"sha": "32d55db18c4f",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-400w/p08.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-400w/p08.jpg-800.webp",
+800
+]
+]
+},
+"projector-400w/images/p09.jpg": {
+"sha": "6c9a64247cfe",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-400w/p09.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-400w/p09.jpg-800.webp",
+800
+]
+]
+},
+"projector-400w/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/projector-400w/whatsapp.png-800.webp",
+128
+]
+]
+},
+"projector-600w/images/p01.jpg": {
+"sha": "98edf8b775ee",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-600w/p01.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-600w/p01.jpg-800.webp",
+800
+]
+]
+},
+"projector-600w/images/p02.jpg": {
+"sha": "f022e3dcd3cb",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-600w/p02.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-600w/p02.jpg-800.webp",
+800
+]
+]
+},
+"projector-600w/images/p03.jpg": {
+"sha": "5c26334e7559",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-600w/p03.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-600w/p03.jpg-800.webp",
+800
+]
+]
+},
+"projector-600w/images/p04.jpg": {
+"sha": "c7977785a18b",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-600w/p04.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-600w/p04.jpg-800.webp",
+800
+]
+]
+},
+"projector-600w/images/p05.jpg": {
+"sha": "d16379a694ae",
+"width": 1000,
+"height": 1000,
+"files": [
+[
+"thumbs/projector-600w/p05.jpg-480.webp",
+480
+],
+[
+"thumbs/projector-600w/p05.jpg-800.webp",
+800
+]
+]
+},
+"projector-600w/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/projector-600w/whatsapp.png-800.webp",
+128
+]
+]
+},
+"projectors/images/300W.webp": {
+"sha": "6dc33240c4b7",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/projectors/300W.webp-480.webp",
+480
+],
+[
+"thumbs/projectors/300W.webp-800.webp",
+800
+]
+]
+},
+"projectors/images/400W.webp": {
+"sha": "dcf7bed3746d",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/projectors/400W.webp-480.webp",
+480
+],
+[
+"thumbs/projectors/400W.webp-800.webp",
+800
+]
+]
+},
+"projectors/images/Projector-solar.jpeg": {
+"sha": "a8f3bbcb90cf",
+"width": 1200,
+"height": 1200,
+"files": [
+[
+"thumbs/projectors/Projector-solar.jpeg-480.webp",
+480
+],
+[
+"thumbs/projectors/Projector-solar.jpeg-800.webp",
+800
+]
+]
+},
+"projectors/images/holding-300w.webp": {
+"sha": "51594c14450c",
+"width": 2048,
+"height": 2048,
+"files": [
+[
+"thumbs/projectors/holding-300w.webp-480.webp",
+480
+],
+[
+"thumbs/projectors/holding-300w.webp-800.webp",
+800
+]
+]
+},
+"projectors/images/remote.webp": {
+"sha": "6b7007733cd1",
+"width": 2048,
+"height": 2048,
+"files": [
+[
+"thumbs/projectors/remote.webp-480.webp",
+480
+],
+[
+"thumbs/projectors/remote.webp-800.webp",
+800
+]
+]
+},
+"projectors/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/projectors/whatsapp.png-800.webp",
+128
+]
+]
+},
+"saqr/images/300W.webp": {
+"sha": "6dc33240c4b7",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/saqr/300W.webp-480.webp",
+480
+],
+[
+"thumbs/saqr/300W.webp-800.webp",
+800
+]
+]
+},
+"saqr/images/400W.webp": {
+"sha": "dcf7bed3746d",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/saqr/400W.webp-480.webp",
+480
+],
+[
+"thumbs/saqr/400W.webp-800.webp",
+800
+]
+]
+},
+"saqr/images/G1-Saqr.jpeg": {
+"sha": "9e45a7d5a5bb",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/saqr/G1-Saqr.jpeg-480.webp",
+480
+],
+[
+"thumbs/saqr/G1-Saqr.jpeg-800.webp",
+800
+]
+]
+},
+"saqr/images/G2-Saqr.jpeg": {
+"sha": "8b32101bbb95",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/saqr/G2-Saqr.jpeg-480.webp",
+480
+],
+[
+"thumbs/saqr/G2-Saqr.jpeg-800.webp",
+800
+]
+]
+},
+"saqr/images/G3-Saqr.jpeg": {
+"sha": "be5008f7af78",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/saqr/G3-Saqr.jpeg-480.webp",
+480
+],
+[
+"thumbs/saqr/G3-Saqr.jpeg-800.webp",
+800
+]
+]
+},
+"saqr/images/G4-Saqr.jpeg": {
+"sha": "8c4a7cf1bfb1",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/saqr/G4-Saqr.jpeg-480.webp",
+480
+],
+[
+"thumbs/saqr/G4-Saqr.jpeg-800.webp",
+800
+]
+]
+},
+"saqr/images/MOKA.jpg": {
+"sha": "38c6c3b2f38a",
+"width": 1200,
+"height": 670,
+"files": [
+[
+"thumbs/saqr/MOKA.jpg-480.webp",
+480
+],
+[
+"thumbs/saqr/MOKA.jpg-800.webp",
+800
+]
+]
+},
+"saqr/images/Saqr.jpeg": {
+"sha": "bead26a498dc",
+"width": 1024,
+"height": 1024,
+"files": [
+[
+"thumbs/saqr/Saqr.jpeg-480.webp",
+480
+],
+[
+"thumbs/saqr/Saqr.jpeg-800.webp",
+800
+]
+]
+},
+"saqr/images/hero.jpg": {
+"sha": "fb69e9312b42",
+"width": 1200,
+"height": 1200,
+"files": [
+[
+"thumbs/saqr/hero.jpg-480.webp",
+480
+],
+[
+"thumbs/saqr/hero.jpg-800.webp",
+800
+]
+]
+},
+"saqr/images/night.jpg": {
+"sha": "28bce3973b18",
+"width": 960,
+"height": 960,
+"files": [
+[
+"thumbs/saqr/night.jpg-480.webp",
+480
+],
+[
+"thumbs/saqr/night.jpg-800.webp",
+800
+]
+]
+},
+"saqr/images/quality.jpg": {
+"sha": "7955e07c7354",
+"width": 1200,
+"height": 1200,
+"files": [
+[
+"thumbs/saqr/quality.jpg-480.webp",
+480
+],
+[
+"thumbs/saqr/quality.jpg-800.webp",
+800
+]
+]
+},
+"saqr/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/saqr/whatsapp.png-800.webp",
+128
+]
+]
+},
+"sprayer-pro/images/ad-01-hero.jpg": {
+"sha": "b4fa16bb6140",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/sprayer-pro/ad-01-hero.jpg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/ad-01-hero.jpg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/ad-02-batteries.jpg": {
+"sha": "24b3e2ab636f",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/sprayer-pro/ad-02-batteries.jpg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/ad-02-batteries.jpg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/ad-03-trigger.jpg": {
+"sha": "3e44fc17e3ce",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/sprayer-pro/ad-03-trigger.jpg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/ad-03-trigger.jpg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/ad-04-pressure.jpg": {
+"sha": "c5afb849898b",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/sprayer-pro/ad-04-pressure.jpg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/ad-04-pressure.jpg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/ad-05-in-the-box.jpg": {
+"sha": "c76e07814aa6",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/sprayer-pro/ad-05-in-the-box.jpg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/ad-05-in-the-box.jpg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/ad-06-comfort.jpg": {
+"sha": "758548b9b8d8",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/sprayer-pro/ad-06-comfort.jpg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/ad-06-comfort.jpg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/ad-07-uses.jpg": {
+"sha": "d02768d2e3df",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/sprayer-pro/ad-07-uses.jpg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/ad-07-uses.jpg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/ad-08-packshot.jpg": {
+"sha": "5e86483b12c5",
+"width": 1080,
+"height": 1080,
+"files": [
+[
+"thumbs/sprayer-pro/ad-08-packshot.jpg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/ad-08-packshot.jpg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/f1.jpeg": {
+"sha": "9efa266e4074",
+"width": 900,
+"height": 900,
+"files": [
+[
+"thumbs/sprayer-pro/f1.jpeg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/f1.jpeg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/f2.jpeg": {
+"sha": "9a90c2458203",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/sprayer-pro/f2.jpeg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/f2.jpeg-800.webp",
+672
+]
+]
+},
+"sprayer-pro/images/f3.jpeg": {
+"sha": "87b7b1dafd9d",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/sprayer-pro/f3.jpeg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/f3.jpeg-800.webp",
+672
+]
+]
+},
+"sprayer-pro/images/f4.jpeg": {
+"sha": "4e6cc3fed031",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/sprayer-pro/f4.jpeg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/f4.jpeg-800.webp",
+672
+]
+]
+},
+"sprayer-pro/images/g1.jpeg": {
+"sha": "e53ac2d8c3c1",
+"width": 900,
+"height": 604,
+"files": [
+[
+"thumbs/sprayer-pro/g1.jpeg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/g1.jpeg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/g2.jpeg": {
+"sha": "4e5f79dd9a1a",
+"width": 900,
+"height": 900,
+"files": [
+[
+"thumbs/sprayer-pro/g2.jpeg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/g2.jpeg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/g3.jpeg": {
+"sha": "b42e18c04cc8",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/sprayer-pro/g3.jpeg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/g3.jpeg-800.webp",
+672
+]
+]
+},
+"sprayer-pro/images/g4.jpeg": {
+"sha": "f6931bcc3f72",
+"width": 672,
+"height": 900,
+"files": [
+[
+"thumbs/sprayer-pro/g4.jpeg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/g4.jpeg-800.webp",
+672
+]
+]
+},
+"sprayer-pro/images/hero.jpeg": {
+"sha": "062b22bafc63",
+"width": 1600,
+"height": 1073,
+"files": [
+[
+"thumbs/sprayer-pro/hero.jpeg-480.webp",
+480
+],
+[
+"thumbs/sprayer-pro/hero.jpeg-800.webp",
+800
+]
+]
+},
+"sprayer-pro/images/whatsapp.png": {
+"sha": "8e9b42255e11",
+"width": 128,
+"height": 128,
+"files": [
+[
+"thumbs/sprayer-pro/whatsapp.png-800.webp",
+128
+]
+]
+}
+}

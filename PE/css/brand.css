@@ -3,7 +3,7 @@
     --prumysl-blue: #202895;
     --prumysl-blue-dark: #151a5e;
     --prumysl-blue-mid: #2a35b8;
-    --prumysl-red: #e63946;
+    --prumysl-red: #d62839;
     --prumysl-red-dark: #d62839;
     --prumysl-gold: #b8860b;
     --prumysl-gold-bg: linear-gradient(135deg, #fff8e1 0%, #fff3cd 100%);
@@ -114,7 +114,7 @@ button.faq-question {
     border: none;
     background: transparent;
     color: var(--prumysl-blue);
-    font-family: 'Cairo', sans-serif;
+    font-family: 'Cairo', 'Cairo Fallback', sans-serif;
     font-size: 0.72rem;
     font-weight: 800;
     padding: 6px 11px;
@@ -531,3 +531,6 @@ header .header-inner:has(.lang-switch) .lang-switch {
         padding: 5px 9px;
     }
 }
+
+/* the main photo keeps its place while it loads */
+.hero-section > a { width: 100%; }

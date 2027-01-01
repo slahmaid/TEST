@@ -36,28 +36,27 @@
             return;
         }
 
-        nodes.forEach(function (el, index) {
-            el.classList.add('reveal');
-            el.style.setProperty('--reveal-delay', String((index % 5) * 70) + 'ms');
-        });
-
         if (!('IntersectionObserver' in window)) {
-            nodes.forEach(function (el) {
-                el.classList.add('is-visible');
-            });
             return;
         }
 
+        var order = 0;
         var observer = new IntersectionObserver(
             function (entries) {
                 entries.forEach(function (entry) {
+                    var el = entry.target;
                     if (entry.isIntersecting) {
-                        entry.target.classList.add('is-visible');
-                        observer.unobserve(entry.target);
+                        el.classList.add('is-visible');
+                        observer.unobserve(el);
+                    } else if (!el.classList.contains('reveal') && entry.boundingClientRect.top > 0) {
+                        // only what is still below the screen is hidden and slides in later:
+                        // what the visitor already sees never disappears
+                        el.style.setProperty('--reveal-delay', (order++ % 5) * 70 + 'ms');
+                        el.classList.add('reveal');
                     }
                 });
             },
-            { root: null, rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
+            { root: null, rootMargin: '0px 0px -8% 0px', threshold: 0 }
         );
 
         nodes.forEach(function (el) {

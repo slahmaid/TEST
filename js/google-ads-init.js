@@ -19,7 +19,8 @@
     var s = d.createElement('script');
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gtId);
-    (d.head || d.documentElement).appendChild(s);
+    // shop pages load it after the first touch (scripts/speed.mjs); thank-you pages at once
+    (w.prumyslLater || function (f) { f(); })(function () { (d.head || d.documentElement).appendChild(s); });
 
     gtag('config', gtId);
     if (awId && awId !== gtId) gtag('config', awId);
