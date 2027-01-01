@@ -5,7 +5,7 @@
 }
 
 .dalil-page {
-    font-family: 'Cairo', sans-serif;
+    font-family: 'Cairo', 'Cairo Fallback', sans-serif;
     min-height: 100dvh;
     margin: 0;
     color: #1a1a2e;

@@ -224,7 +224,7 @@ export function buildSeo({ ROOT, SITE, SRC, products, esc, plain, page, thankYou
       { '@type': 'CollectionPage', '@id': url + '#webpage', url, name: title, description: desc, inLanguage: 'fr', isPartOf: { '@id': SITE + '/#website' } },
       { '@type': 'ItemList', itemListElement: inFrench.map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: url + x.slug + '/', name: x.fr.name })) },
       { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } ] };
-    const trackers = cut('    <script>\n    !function(f,b,e,v,n,t,s)', '    <script src="js/google-ads-init.js"></script>').split('src="js/').join('src="../js/');
+    const trackers = cut('    <script>\n    !function(f,b,e,v,n,t,s)', '    <script src="js/google-ads-init.js" defer></script>').split('src="js/').join('src="../js/');
     return `<!DOCTYPE html>
 <!-- Built by scripts/build-products.mjs (scripts/seo.mjs) — do not edit by hand. -->
 <html lang="fr" dir="ltr">
@@ -254,7 +254,7 @@ ${alternates('', true)}
 ${JSON.stringify(ld, null, 1).replace(/</g, '\\u003c')}
     </script>
 ${trackers}
-${cut('<style>', '</style>')}
+${cut('<style>\n        :root', '</style>')}
     <style>.cat-block__title { padding-right: 0; border-right: 0; padding-left: 12px; border-left: 4px solid var(--accent-blue); } .faq-question::after { margin-right: 0; margin-left: 12px; } .faq-question { text-align: left; }</style>
 </head>
 <body class="home-page">

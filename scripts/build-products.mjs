@@ -15,12 +15,14 @@
  * It also makes, for Google (see scripts/seo.mjs):
  *   /fr/ and /fr/<slug>/   the French pages, from products/_fr/<slug>.json (the price always comes from the Arabic page)
  *   sitemap.xml            the list of pages Google should show
+ *   the speed work on every page   see scripts/speed.mjs (after adding photos, run first: python scripts/thumbs.py)
  *   the Arabic ⇄ French links and the « other products » links on every product page
  */
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { buildSeo, stripMarks } from './seo.mjs';
+import { speedUp } from './speed.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(ROOT, 'products');
@@ -204,7 +206,7 @@ ${JSON.stringify(ld, null, 1).replace(/</g, '\\u003c')}
 
 ${pixels}
     <style>
-        .old-price-line { display: block; margin-top: 4px; color: #8b8fa8; font-size: .55em; font-weight: 600; }
+        .old-price-line { display: block; margin-top: 4px; color: #62667f; font-size: .55em; font-weight: 600; }
         .old-price-line b { color: #17803f; }
         .pp-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 6px 0 14px; }
         .pp-badges span { background: #eef0fb; color: #202895; border-radius: 999px; padding: 6px 12px; font-size: .86rem; font-weight: 700; }
@@ -492,5 +494,6 @@ updateHome(all);
 const withLang = (lang, fn) => { LANG = lang; try { return fn(); } finally { LANG = 'ar'; } };
 const french = buildSeo({ ROOT, SITE, SRC, products: all, esc, plain,
   page: (p) => withLang('fr', () => pageHtml(p, base)), thankYou: (p) => withLang('fr', () => thankYouHtml(p, baseTy)) });
+console.log('✓ ' + speedUp(ROOT) + ' pages made fast (scripts/speed.mjs)');
 console.log('✓ ' + french + ' French page(s) → /fr/   ✓ sitemap.xml');
 console.log('\nDone: ' + todo.length + ' page(s). Preview: npm run serve, then open http://localhost:8765/' + (todo[0] ? todo[0].slug + '/' : ''));

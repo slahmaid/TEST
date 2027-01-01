@@ -1,6 +1,7 @@
 import http from 'http';
 import fs from 'fs';
 import path from 'path';
+import zlib from 'zlib';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -20,6 +21,7 @@ const mime = {
   '.gif': 'image/gif',
   '.mp4': 'video/mp4',
   '.ico': 'image/x-icon',
+  '.woff2': 'font/woff2',
 };
 
 http
@@ -45,7 +47,14 @@ http
       return;
     }
     const ext = path.extname(file).toLowerCase();
-    res.writeHead(200, { 'Content-Type': mime[ext] || 'application/octet-stream' });
+    const type = { 'Content-Type': mime[ext] || 'application/octet-stream', 'Cache-Control': 'no-cache' };
+    // texts are compressed, like on GitHub Pages
+    if (/^\.(html|css|js|json|svg|xml)$/.test(ext) && /gzip/.test(req.headers['accept-encoding'] || '')) {
+      res.writeHead(200, { ...type, 'Content-Encoding': 'gzip' });
+      fs.createReadStream(file).pipe(zlib.createGzip()).pipe(res);
+      return;
+    }
+    res.writeHead(200, type);
     fs.createReadStream(file).pipe(res);
   })
   .listen(port, '127.0.0.1', () => {

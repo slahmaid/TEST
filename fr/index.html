@@ -4,6 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>/* trackers wait for the first touch, or 5 seconds */
+    (function(w){var q=[],on=0,e=['pointerdown','touchstart','keydown','scroll','mousemove'];function go(){if(on)return;on=1;e.forEach(function(n){w.removeEventListener(n,go)});q.forEach(function(f){f()})}
+    w.prumyslLater=function(f){on?f():q.push(f)};e.forEach(function(n){w.addEventListener(n,go,{passive:true})});w.addEventListener('load',function(){setTimeout(go,5000)})})(window);</script>
+    <!-- speed:icon --><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <title>Caméra solaire 4G et projecteur solaire au Maroc | Prumysl</title>
     <meta name="description" content="Caméras de surveillance solaires 4G, projecteurs solaires 200W à 600W et pulvérisateurs au Maroc. Livraison gratuite et paiement à la livraison.">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -19,9 +23,8 @@
     <meta property="og:locale" content="fr_MA">
     <meta property="og:site_name" content="Prumysl">
     <meta name="theme-color" content="#202895">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- speed:font:start --><link rel="preload" href="/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <style>@font-face{font-family:Cairo;font-weight:400 800;font-display:swap;src:url(/fonts/cairo-arabic.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:Cairo;font-weight:400 800;font-display:swap;src:url(/fonts/cairo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-200B,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:Cairo;font-weight:400 800;font-display:swap;src:url(/fonts/cairo-latin-ext.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4}@font-face{font-family:"Cairo Fallback";font-weight:400;src:local(Arial),local(Arial),local(Roboto);size-adjust:129%;ascent-override:101.0%;descent-override:44.3%;line-gap-override:0%;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:"Cairo Fallback";font-weight:400;src:local(Arial),local(Arial),local(Roboto);size-adjust:92%;ascent-override:141.6%;descent-override:62.1%;line-gap-override:0%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-200B,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:"Cairo Fallback";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local(Roboto);size-adjust:137%;ascent-override:95.1%;descent-override:41.7%;line-gap-override:0%;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:"Cairo Fallback";font-weight:600 700;src:local("Arial Bold"),local("Arial-BoldMT"),local(Roboto);size-adjust:89%;ascent-override:146.4%;descent-override:64.2%;line-gap-override:0%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-200B,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:"Cairo Fallback";font-weight:800 900;src:local("Arial Bold"),local("Arial-BoldMT"),local(Roboto);size-adjust:142%;ascent-override:91.8%;descent-override:40.2%;line-gap-override:0%;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}@font-face{font-family:"Cairo Fallback";font-weight:800 900;src:local("Arial Bold"),local("Arial-BoldMT"),local(Roboto);size-adjust:90%;ascent-override:144.8%;descent-override:63.4%;line-gap-override:0%;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-200B,U+2011-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style><!-- speed:font:end -->
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/brand.css">
     <link rel="stylesheet" href="../css/social-footer.css">
@@ -267,7 +270,7 @@
     if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
     n.queue=[];t=b.createElement(e);t.async=!0;
     t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    prumyslLater(function(){s.parentNode.insertBefore(t,s)})}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '740114099139411');
     fbq('track', 'PageView');
@@ -282,7 +285,7 @@
 !function (w, d, t) {
   w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
 var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
-;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];prumyslLater(function(){e.parentNode.insertBefore(n,e)})};
 
 
   ttq.load('D9DOD5BC77UBS5FSGA70');
@@ -291,15 +294,15 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 </script>
 <!-- TikTok Pixel Code End -->
     <!-- Google Ads tag -->
-    <script src="../js/google-ads-config.js"></script>
-    <script src="../js/google-ads-init.js"></script>
+    <script src="../js/google-ads-config.js" defer></script>
+    <script src="../js/google-ads-init.js" defer></script>
 <style>
         :root {
             --accent-blue: #202895;
             --success-green: #28a745;
             --bg-light: #f8f9fa;
             --text-gray: #555;
-            --danger-red: #e63946;
+            --danger-red: #d62839;
             --soft-blue: #f4f5ff;
             --accent-gold: #b8860b;
         }
@@ -353,7 +356,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             justify-content: center;
             align-items: center;
         }
-        .logo-container { max-width: 150px; }
+        .logo-container { width: 150px; max-width: 150px; }
         .logo-container img { width: 100%; height: auto; display: block; }
 
         .contact-quick-row {
@@ -381,8 +384,8 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             text-align: center;
         }
         .contact-quick-btn--call {
-            background: #25d366;
-            box-shadow: 0 3px 0 #1da851;
+            background: #0b7f3f;
+            box-shadow: 0 3px 0 #075a2c;
         }
         .contact-quick-btn--wa {
             background: var(--accent-blue);
@@ -944,7 +947,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
     <header>
         <div class="header-inner">
             <!-- seo:lang:start --><a href="../" hreflang="ar" lang="ar" style="position:absolute;inset-inline-end:14px;top:50%;transform:translateY(-50%);padding:6px 10px;border:1px solid #d5d8ea;border-radius:10px;color:#202895;background:#fff;font-size:.8rem;font-weight:800;text-decoration:none">العربية</a><!-- seo:lang:end -->
-            <div class="logo-container"><a href="./" aria-label="Prumysl — Accueil"><img src="../images/logo.svg" alt="Prumysl Maroc" width="150" height="50"></a></div>
+            <div class="logo-container"><a href="./" aria-label="Prumysl — Accueil"><img src="../images/logo.svg" alt="Prumysl Maroc" width="150" height="53"></a></div>
         </div>
     </header>
     <div class="contact-quick-row" role="region" aria-label="Contact rapide">
@@ -963,16 +966,16 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             <div class="container">
                 <div class="section-head"><h2 id="products-heading">Nos produits</h2><p>Choisissez un produit et commandez directement sur sa page</p></div>
                 <nav class="cat-nav" aria-label="Catégories">
-                    <a class="cat-card" href="#cat-cameras"><span class="cat-card__media"><img src="../moka/images/g2.jpeg" alt="Caméras de surveillance" width="300" height="300" loading="lazy" decoding="async"></span><span class="cat-card__text"><strong>Caméras de surveillance</strong><small>Solaires, 4G</small></span><span class="cat-card__go" aria-hidden="true">›</span></a>
-                    <a class="cat-card" href="#cat-lighting"><span class="cat-card__media"><img src="../projector-200w/images/p01.jpg" alt="Éclairage solaire" width="300" height="300" loading="lazy" decoding="async"></span><span class="cat-card__text"><strong>Éclairage solaire</strong><small>De 200W à 600W</small></span><span class="cat-card__go" aria-hidden="true">›</span></a>
-                    <a class="cat-card" href="#cat-farm"><span class="cat-card__media"><img src="../petrol-sprayer/images/hero.jpeg" alt="Matériel agricole" width="300" height="300" loading="lazy" decoding="async"></span><span class="cat-card__text"><strong>Matériel agricole</strong><small>Pulvérisateurs</small></span><span class="cat-card__go" aria-hidden="true">›</span></a>
-                    <a class="cat-card" href="#cat-tools"><span class="cat-card__media"><img src="../PE/images/Feature-2.jpeg" alt="Outils" width="300" height="300" loading="lazy" decoding="async"></span><span class="cat-card__text"><strong>Outils</strong><small>Pince à sertir</small></span><span class="cat-card__go" aria-hidden="true">›</span></a>
+                    <a class="cat-card" href="#cat-cameras"><span class="cat-card__media"><img src="../moka/images/g2.jpeg" srcset="../thumbs/moka/g2.jpeg-480.webp 480w, ../thumbs/moka/g2.jpeg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Caméras de surveillance" width="300" height="300" loading="lazy" decoding="async"></span><span class="cat-card__text"><strong>Caméras de surveillance</strong><small>Solaires, 4G</small></span><span class="cat-card__go" aria-hidden="true">›</span></a>
+                    <a class="cat-card" href="#cat-lighting"><span class="cat-card__media"><img src="../projector-200w/images/p01.jpg" srcset="../thumbs/projector-200w/p01.jpg-480.webp 480w, ../thumbs/projector-200w/p01.jpg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Éclairage solaire" width="300" height="300" loading="lazy" decoding="async"></span><span class="cat-card__text"><strong>Éclairage solaire</strong><small>De 200W à 600W</small></span><span class="cat-card__go" aria-hidden="true">›</span></a>
+                    <a class="cat-card" href="#cat-farm"><span class="cat-card__media"><img src="../petrol-sprayer/images/hero.jpeg" srcset="../thumbs/petrol-sprayer/hero.jpeg-480.webp 480w, ../thumbs/petrol-sprayer/hero.jpeg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Matériel agricole" width="300" height="300" loading="lazy" decoding="async"></span><span class="cat-card__text"><strong>Matériel agricole</strong><small>Pulvérisateurs</small></span><span class="cat-card__go" aria-hidden="true">›</span></a>
+                    <a class="cat-card" href="#cat-tools"><span class="cat-card__media"><img src="../PE/images/Feature-2.jpeg" srcset="../thumbs/PE/Feature-2.jpeg-480.webp 480w, ../thumbs/PE/Feature-2.jpeg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Outils" width="300" height="300" loading="lazy" decoding="async"></span><span class="cat-card__text"><strong>Outils</strong><small>Pince à sertir</small></span><span class="cat-card__go" aria-hidden="true">›</span></a>
                 </nav>
                 <div class="cat-block" id="cat-cameras">
                     <h3 class="cat-block__title">Caméras de surveillance</h3>
                     <div class="product-grid">
                     <article class="product-card">
-                        <a class="product-card__media" href="moka/"><img src="../moka/images/g2.jpeg" alt="Caméra solaire 4G Moka installée à l’entrée d’une villa" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="moka/"><img src="../moka/images/g2.jpeg" srcset="../thumbs/moka/g2.jpeg-480.webp 480w, ../thumbs/moka/g2.jpeg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Caméra solaire 4G Moka installée à l’entrée d’une villa" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">4G</span>
                             <h3>Caméra solaire Moka 4G</h3>
@@ -981,7 +984,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                         </div>
                     </article>
                     <article class="product-card">
-                        <a class="product-card__media" href="moka-pro-max/"><img src="../moka-pro-max/images/G-2.jpg" alt="Caméra solaire 4G Moka Pro Max installée sur un mur" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="moka-pro-max/"><img src="../moka-pro-max/images/G-2.jpg" srcset="../thumbs/moka-pro-max/G-2.jpg-480.webp 480w, ../thumbs/moka-pro-max/G-2.jpg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Caméra solaire 4G Moka Pro Max installée sur un mur" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">La plus vendue</span>
                             <h3>Caméra solaire Moka Pro Max 4G</h3>
@@ -990,7 +993,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                         </div>
                     </article>
                     <article class="product-card">
-                        <a class="product-card__media" href="guard-corps/"><img src="../guard-corps/images/G2.jpeg" alt="Caméra solaire 4G Guard Corps à trois objectifs sur une maison" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="guard-corps/"><img src="../guard-corps/images/G2.jpeg" srcset="../thumbs/guard-corps/G2.jpeg-480.webp 480w, ../thumbs/guard-corps/G2.jpeg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Caméra solaire 4G Guard Corps à trois objectifs sur une maison" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">3 écrans en direct</span>
                             <h3>Caméra solaire Guard Corps 4G</h3>
@@ -999,7 +1002,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                         </div>
                     </article>
                     <article class="product-card">
-                        <a class="product-card__media" href="saqr/"><img src="../saqr/images/G4-Saqr.jpeg" alt="Caméra solaire 4G Saqr installée sur une maison au Maroc" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="saqr/"><img src="../saqr/images/G4-Saqr.jpeg" srcset="../thumbs/saqr/G4-Saqr.jpeg-480.webp 480w, ../thumbs/saqr/G4-Saqr.jpeg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Caméra solaire 4G Saqr installée sur une maison au Maroc" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">Longue distance</span>
                             <h3>Caméra solaire Saqr 4G zoom 36×</h3>
@@ -1013,7 +1016,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                     <h3 class="cat-block__title">Éclairage solaire</h3>
                     <div class="product-grid">
                     <article class="product-card">
-                        <a class="product-card__media" href="projector-200w/"><img src="../projector-200w/images/p01.jpg" alt="Projecteur solaire ARVADIS 200W avec panneau solaire et télécommande" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="projector-200w/"><img src="../projector-200w/images/p01.jpg" srcset="../thumbs/projector-200w/p01.jpg-480.webp 480w, ../thumbs/projector-200w/p01.jpg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Projecteur solaire ARVADIS 200W avec panneau solaire et télécommande" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">Petits espaces</span>
                             <h3>Projecteur solaire ARVADIS 200W</h3>
@@ -1022,7 +1025,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                         </div>
                     </article>
                     <article class="product-card">
-                        <a class="product-card__media" href="projector-300w/"><img src="../projector-300w/images/p02.jpg" alt="Projecteur solaire ARVADIS 300W avec panneau solaire et télécommande" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="projector-300w/"><img src="../projector-300w/images/p02.jpg" srcset="../thumbs/projector-300w/p02.jpg-480.webp 480w, ../thumbs/projector-300w/p02.jpg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Projecteur solaire ARVADIS 300W avec panneau solaire et télécommande" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">Entrées et terrasses</span>
                             <h3>Projecteur solaire ARVADIS 300W</h3>
@@ -1031,7 +1034,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                         </div>
                     </article>
                     <article class="product-card">
-                        <a class="product-card__media" href="projector-400w/"><img src="../projector-400w/images/p01.jpg" alt="Projecteur solaire ARVADIS 400W avec panneau solaire et télécommande" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="projector-400w/"><img src="../projector-400w/images/p01.jpg" srcset="../thumbs/projector-400w/p01.jpg-480.webp 480w, ../thumbs/projector-400w/p01.jpg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Projecteur solaire ARVADIS 400W avec panneau solaire et télécommande" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">Grands espaces</span>
                             <h3>Projecteur solaire ARVADIS 400W</h3>
@@ -1040,7 +1043,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                         </div>
                     </article>
                     <article class="product-card">
-                        <a class="product-card__media" href="projector-600w/"><img src="../projector-600w/images/p01.jpg" alt="Projecteur solaire ARVADIS 600W avec panneau solaire et télécommande" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="projector-600w/"><img src="../projector-600w/images/p01.jpg" srcset="../thumbs/projector-600w/p01.jpg-480.webp 480w, ../thumbs/projector-600w/p01.jpg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Projecteur solaire ARVADIS 600W avec panneau solaire et télécommande" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">Le plus puissant</span>
                             <h3>Projecteur solaire ARVADIS 600W</h3>
@@ -1054,7 +1057,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                     <h3 class="cat-block__title">Matériel agricole</h3>
                     <div class="product-grid">
                     <article class="product-card">
-                        <a class="product-card__media" href="petrol-sprayer/"><img src="../petrol-sprayer/images/hero.jpeg" alt="Pulvérisateur à essence Prumysl AS-768 utilisé dans un champ" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="petrol-sprayer/"><img src="../petrol-sprayer/images/hero.jpeg" srcset="../thumbs/petrol-sprayer/hero.jpeg-480.webp 480w, ../thumbs/petrol-sprayer/hero.jpeg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Pulvérisateur à essence Prumysl AS-768 utilisé dans un champ" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">Grandes surfaces</span>
                             <h3>Pulvérisateur à essence Prumysl AS-768</h3>
@@ -1063,7 +1066,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                         </div>
                     </article>
                     <article class="product-card">
-                        <a class="product-card__media" href="sprayer-pro/"><img src="../sprayer-pro/images/hero.jpeg" alt="Pulvérisateur électrique à dos Prumysl utilisé sur des oliviers" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="sprayer-pro/"><img src="../sprayer-pro/images/hero.jpeg" srcset="../thumbs/sprayer-pro/hero.jpeg-480.webp 480w, ../thumbs/sprayer-pro/hero.jpeg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Pulvérisateur électrique à dos Prumysl utilisé sur des oliviers" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">Nouveau</span>
                             <h3>Pulvérisateur électrique à dos Prumysl</h3>
@@ -1077,7 +1080,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
                     <h3 class="cat-block__title">Outils</h3>
                     <div class="product-grid">
                     <article class="product-card">
-                        <a class="product-card__media" href="PE/"><img src="../PE/images/Feature-2.jpeg" alt="Pince à sertir les embouts de câblage HSC8 6-4A" width="400" height="400" loading="lazy" decoding="async"></a>
+                        <a class="product-card__media" href="PE/"><img src="../PE/images/Feature-2.jpeg" srcset="../thumbs/PE/Feature-2.jpeg-480.webp 480w, ../thumbs/PE/Feature-2.jpeg-800.webp 800w" sizes="(min-width: 768px) 400px, 46vw" alt="Pince à sertir les embouts de câblage HSC8 6-4A" width="400" height="400" loading="lazy" decoding="async"></a>
                         <div class="product-card__body">
                             <span class="product-card__tag">Outils</span>
                             <h3>Pince à sertir HSC8 6-4A</h3>
@@ -1102,7 +1105,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             </div>
         </section>
     </main>
-    <footer class="site-footer"><img src="../images/logo.svg" alt="Prumysl" class="footer-logo" width="120" height="40"><p>© 2026 Prumysl — Maroc</p><p class="footer-shop" style="margin:18px 0 64px"><a href="https://www.google.com/maps?cid=3249220759450900030" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:4px">📍 Notre magasin : Av. Tizi Ousli, Casablanca</a></p></footer>
+    <footer class="site-footer"><img src="../images/logo.svg" alt="Prumysl" class="footer-logo" width="120" height="43"><p>© 2027 Prumysl — Maroc</p><p class="footer-shop" style="margin:18px 0 64px"><a href="https://www.google.com/maps?cid=3249220759450900030" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:4px">📍 Notre magasin : Av. Tizi Ousli, Casablanca</a></p></footer>
     <a class="whatsapp-float" href="https://api.whatsapp.com/send?phone=212723496854&amp;text=Bonjour%2C%20je%20veux%20des%20informations%20sur%20les%20produits%20Prumysl" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><img src="../images/whatsapp.png" alt="WhatsApp" width="56" height="56" decoding="async"></a>
     <script src="../js/faq-accordion.js" defer></script>
     <script src="../js/social-footer.js" defer></script>
